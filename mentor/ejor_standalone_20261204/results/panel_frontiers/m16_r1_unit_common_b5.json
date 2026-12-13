@@ -1,0 +1,138 @@
+{
+  "status": "optimal",
+  "value": "4",
+  "probabilities": [
+    "1/5",
+    "1/5",
+    "1/5",
+    "1/5",
+    "1/5"
+  ],
+  "equality_dual": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "4/3",
+    "0",
+    "4/3",
+    "0",
+    "0",
+    "0",
+    "0",
+    "-1",
+    "0"
+  ],
+  "inequality_dual": [],
+  "all_column_dual_slacks_nonnegative": true,
+  "exact_primal_dual_equality": true,
+  "dual_reconstruction_repaired": false,
+  "p": 5,
+  "m": 16,
+  "r": 1,
+  "action_count": 5,
+  "enumerated_states": 4845,
+  "allowed_states": 70,
+  "fees": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "limits": [
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "capacity_budget": 5,
+  "reserve": null,
+  "premium": "0",
+  "alpha": null,
+  "counts": [
+    [
+      0,
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      4,
+      0,
+      4,
+      4,
+      4
+    ],
+    [
+      4,
+      4,
+      0,
+      4,
+      4
+    ],
+    [
+      4,
+      4,
+      4,
+      0,
+      4
+    ],
+    [
+      4,
+      4,
+      4,
+      4,
+      0
+    ]
+  ],
+  "expected_fee": "4",
+  "expected_active": "4",
+  "active_distribution": {
+    "4": "1"
+  },
+  "hard_capacity": 4,
+  "personal_maximum": [
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "certified_overlap_and_query_margins": true,
+  "case": "m16_r1_unit_common_b5",
+  "fee_id": "unit",
+  "limit_id": "common",
+  "independent_expected_fee": "148292923329/30517578125",
+  "independent_expected_active": "148292923329/30517578125",
+  "independent_hard_capacity": 5,
+  "independent_feasible": false,
+  "reviewer_symmetric_baseline": {
+    "status": "optimal",
+    "value": "4",
+    "probabilities": [
+      "1"
+    ],
+    "equality_dual": [
+      "4",
+      "0"
+    ],
+    "inequality_dual": [],
+    "all_column_dual_slacks_nonnegative": true,
+    "exact_primal_dual_equality": true,
+    "dual_reconstruction_repaired": false,
+    "occupancies": [
+      [
+        0,
+        4,
+        4,
+        4,
+        4
+      ]
+    ]
+  }
+}

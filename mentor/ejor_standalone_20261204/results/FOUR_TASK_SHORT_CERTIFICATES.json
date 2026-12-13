@@ -1,0 +1,481 @@
+{
+  "passed": true,
+  "scope": "postprocessing the fixed m=4 registry, not a new selected experiment",
+  "certificates": [
+    {
+      "status": "optimal",
+      "value": "56/15",
+      "probabilities": [
+        "4/15",
+        "1/6",
+        "17/30"
+      ],
+      "equality_dual": [
+        "16/3",
+        "-2/3",
+        "-1/3"
+      ],
+      "inequality_dual": [],
+      "all_column_dual_slacks_nonnegative": true,
+      "exact_primal_dual_equality": true,
+      "dual_reconstruction_repaired": false,
+      "r": 2,
+      "m": 4,
+      "personal_limit": 3,
+      "templates": [
+        {
+          "queried_subsets": [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "omitted_pairs": [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "loads": [
+            0,
+            0,
+            2,
+            3,
+            3
+          ],
+          "active": 3,
+          "duplicate_pairs": 1,
+          "intersecting_distinct_pairs": 5
+        },
+        {
+          "queried_subsets": [
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "omitted_pairs": [
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "loads": [
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "active": 4,
+          "duplicate_pairs": 2,
+          "intersecting_distinct_pairs": 0
+        },
+        {
+          "queried_subsets": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "omitted_pairs": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "loads": [
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "active": 4,
+          "duplicate_pairs": 0,
+          "intersecting_distinct_pairs": 4
+        }
+      ],
+      "lift": "independent uniform reviewer and task permutations; allowed because this certificate uses common fees and limits"
+    },
+    {
+      "status": "optimal",
+      "value": "177/40",
+      "probabilities": [
+        "1/40",
+        "21/40",
+        "9/20"
+      ],
+      "equality_dual": [
+        "23/4",
+        "-11/24",
+        "-7/24"
+      ],
+      "inequality_dual": [],
+      "all_column_dual_slacks_nonnegative": true,
+      "exact_primal_dual_equality": true,
+      "dual_reconstruction_repaired": false,
+      "r": 3,
+      "m": 4,
+      "personal_limit": 4,
+      "templates": [
+        {
+          "queried_subsets": [
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "omitted_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "loads": [
+            0,
+            0,
+            4,
+            4,
+            4
+          ],
+          "active": 3,
+          "duplicate_pairs": 6,
+          "intersecting_distinct_pairs": 0
+        },
+        {
+          "queried_subsets": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "omitted_pairs": [
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "loads": [
+            0,
+            3,
+            3,
+            3,
+            3
+          ],
+          "active": 4,
+          "duplicate_pairs": 0,
+          "intersecting_distinct_pairs": 6
+        },
+        {
+          "queried_subsets": [
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ]
+          ],
+          "omitted_pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "loads": [
+            2,
+            2,
+            2,
+            3,
+            3
+          ],
+          "active": 5,
+          "duplicate_pairs": 1,
+          "intersecting_distinct_pairs": 1
+        }
+      ],
+      "lift": "independent uniform reviewer and task permutations; allowed because this certificate uses common fees and limits"
+    },
+    {
+      "status": "optimal",
+      "value": "23/5",
+      "probabilities": [
+        "2/5",
+        "3/5"
+      ],
+      "equality_dual": [
+        "4",
+        "1",
+        "0"
+      ],
+      "inequality_dual": [],
+      "all_column_dual_slacks_nonnegative": true,
+      "exact_primal_dual_equality": true,
+      "dual_reconstruction_repaired": false,
+      "r": 3,
+      "m": 4,
+      "personal_limit": 3,
+      "templates": [
+        {
+          "queried_subsets": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "omitted_pairs": [
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "loads": [
+            0,
+            3,
+            3,
+            3,
+            3
+          ],
+          "active": 4,
+          "duplicate_pairs": 0,
+          "intersecting_distinct_pairs": 6
+        },
+        {
+          "queried_subsets": [
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              4
+            ]
+          ],
+          "omitted_pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "loads": [
+            1,
+            3,
+            3,
+            2,
+            3
+          ],
+          "active": 5,
+          "duplicate_pairs": 1,
+          "intersecting_distinct_pairs": 2
+        }
+      ],
+      "lift": "independent uniform reviewer and task permutations; allowed because this certificate uses common fees and limits"
+    }
+  ]
+}

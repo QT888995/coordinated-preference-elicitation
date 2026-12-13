@@ -1,0 +1,50 @@
+[
+  {
+    "track": "aesthetics",
+    "dimension": "preference",
+    "prompt_id": 213,
+    "session": 276,
+    "rows": 40,
+    "assets": [
+      27,
+      188,
+      460,
+      566,
+      593,
+      601,
+      606,
+      636
+    ],
+    "people": [
+      "eval_002",
+      "eval_004",
+      "eval_005",
+      "eval_007",
+      "eval_010"
+    ]
+  },
+  {
+    "track": "aesthetics",
+    "dimension": "preference",
+    "prompt_id": 217,
+    "session": 276,
+    "rows": 40,
+    "assets": [
+      27,
+      188,
+      460,
+      566,
+      593,
+      601,
+      606,
+      636
+    ],
+    "people": [
+      "eval_002",
+      "eval_004",
+      "eval_005",
+      "eval_007",
+      "eval_010"
+    ]
+  }
+]

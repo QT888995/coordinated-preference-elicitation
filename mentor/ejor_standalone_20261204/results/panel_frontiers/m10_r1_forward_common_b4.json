@@ -1,0 +1,178 @@
+{
+  "status": "optimal",
+  "value": "34/5",
+  "probabilities": [
+    "1/10",
+    "1/10",
+    "1/10",
+    "1/10",
+    "1/10",
+    "1/10",
+    "1/10",
+    "1/10",
+    "1/10",
+    "1/10"
+  ],
+  "equality_dual": [
+    "16",
+    "-2",
+    "0",
+    "0",
+    "4",
+    "10/3",
+    "8/3",
+    "8/3",
+    "4/3",
+    "-4/3",
+    "-4/3",
+    "-4/3",
+    "-4/3",
+    "-4/3",
+    "-4/3"
+  ],
+  "inequality_dual": [],
+  "all_column_dual_slacks_nonnegative": true,
+  "exact_primal_dual_equality": true,
+  "dual_reconstruction_repaired": false,
+  "p": 5,
+  "m": 10,
+  "r": 1,
+  "action_count": 5,
+  "enumerated_states": 1001,
+  "allowed_states": 50,
+  "fees": [
+    "1/2",
+    "1",
+    "1",
+    "2",
+    "4"
+  ],
+  "limits": [
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "capacity_budget": 4,
+  "reserve": null,
+  "premium": "0",
+  "alpha": null,
+  "counts": [
+    [
+      0,
+      3,
+      1,
+      3,
+      3
+    ],
+    [
+      0,
+      3,
+      3,
+      3,
+      1
+    ],
+    [
+      1,
+      0,
+      3,
+      3,
+      3
+    ],
+    [
+      1,
+      3,
+      3,
+      0,
+      3
+    ],
+    [
+      3,
+      0,
+      1,
+      3,
+      3
+    ],
+    [
+      3,
+      1,
+      3,
+      0,
+      3
+    ],
+    [
+      3,
+      1,
+      3,
+      3,
+      0
+    ],
+    [
+      3,
+      3,
+      0,
+      1,
+      3
+    ],
+    [
+      3,
+      3,
+      0,
+      3,
+      1
+    ],
+    [
+      3,
+      3,
+      3,
+      1,
+      0
+    ]
+  ],
+  "expected_fee": "34/5",
+  "expected_active": "4",
+  "active_distribution": {
+    "4": "1"
+  },
+  "hard_capacity": 4,
+  "personal_maximum": [
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "certified_overlap_and_query_margins": true,
+  "case": "m10_r1_forward_common_b4",
+  "fee_id": "forward",
+  "limit_id": "common",
+  "independent_expected_fee": "148189833/19531250",
+  "independent_expected_active": "8717049/1953125",
+  "independent_hard_capacity": 5,
+  "independent_feasible": false,
+  "reviewer_symmetric_baseline": {
+    "status": "optimal",
+    "value": "34/5",
+    "probabilities": [
+      "1"
+    ],
+    "equality_dual": [
+      "34/5",
+      "0"
+    ],
+    "inequality_dual": [],
+    "all_column_dual_slacks_nonnegative": true,
+    "exact_primal_dual_equality": true,
+    "dual_reconstruction_repaired": false,
+    "occupancies": [
+      [
+        0,
+        1,
+        3,
+        3,
+        3
+      ]
+    ]
+  }
+}

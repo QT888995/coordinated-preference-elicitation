@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "raw_rank_rows": 14460,
+  "valid_criterion_tasks": 719,
+  "ranking_bundles": 3595,
+  "excluded_prompt_ids": [
+    213,
+    217
+  ],
+  "complete_matched_panels": {
+    "aesthetics": 79,
+    "descriptions": 80
+  },
+  "group_join": "exact asset set and exact prompt text; criterion-specific released prompt IDs",
+  "cohorts": {
+    "aesthetics": [
+      "eval_002",
+      "eval_004",
+      "eval_005",
+      "eval_007",
+      "eval_010"
+    ],
+    "descriptions": [
+      "eval_001",
+      "eval_003",
+      "eval_006",
+      "eval_008",
+      "eval_009"
+    ]
+  },
+  "source_query": "one released four-model ranking bundle, originally derived from six pair comparisons"
+}

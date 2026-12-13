@@ -1,0 +1,8 @@
+{
+  "dataset": "liuhyuu/NetEaseCrowd",
+  "revision": "23f55b8f6c3f3489ae41a3cda48e645c6ee53141",
+  "parquet_files": [
+    "annotation.parquet"
+  ],
+  "official_link": "https://github.com/fuxiAIlab/NetEaseCrowd-Dataset"
+}

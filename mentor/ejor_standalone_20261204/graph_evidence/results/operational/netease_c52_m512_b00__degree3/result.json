@@ -1,0 +1,672 @@
+{
+  "status": "complete",
+  "case": {
+    "id": "netease_c52_m512_b00__degree3",
+    "input": "inputs\\cases\\netease_c52_m512_b00.npz",
+    "source": "netease",
+    "people": 24,
+    "queries": 512,
+    "trace": true,
+    "sha256": "9ae3eb181224dc0f4769722310660015fd55b4af09088d16eb7da53926bfce88",
+    "original_case_id": "netease_c52_m512_b00",
+    "methods": [
+      "degree3_xor"
+    ]
+  },
+  "build_seconds": 0.011118100002931897,
+  "unweighted_screen_and_component_seconds": 0.0006122999984654598,
+  "degree_mean_lower": 21.12197114097415,
+  "records": [
+    {
+      "seed": 20261203,
+      "fee_scenario": "unit",
+      "method": "degree3_xor",
+      "people": 24,
+      "queries": 512,
+      "hard_capacity": 24,
+      "expected_contacts": 22.1142578125,
+      "expected_fee": 22.1142578125,
+      "complete_support_contact_histogram": {
+        "22": 376,
+        "21": 220,
+        "23": 285,
+        "24": 86,
+        "20": 51,
+        "19": 6
+      },
+      "support": 1024,
+      "moment_certificate": "all codes nonzero/distinct; complete exact affine-character support accumulation",
+      "preprocessing_seconds": 0.023960400001669768,
+      "policy_and_final_verification_seconds": 0.23506839999754447,
+      "end_to_end_policy_seconds": 0.25902879999921424,
+      "initial_full_support_verification_seconds": 0.0005227000001468696,
+      "final_full_support_verification_seconds": 0.0005501999985426664,
+      "optimization": {
+        "optimization_wall_seconds": 0.14578289999917615,
+        "optimization_cpu_seconds": 0.140625,
+        "proposals": 2048,
+        "accepted": 1889,
+        "time_budget_seconds": 10.0,
+        "time_limit_reached": false,
+        "trace": [
+          {
+            "proposals": 32,
+            "cumulative_optimization_and_verification_seconds": 0.0027094999968539923,
+            "prefix_verification_seconds": 0.00042460000258870423,
+            "hard_capacity": 24,
+            "expected_fee": 22.125,
+            "expected_contacts": 22.125
+          },
+          {
+            "proposals": 128,
+            "cumulative_optimization_and_verification_seconds": 0.008401200000662357,
+            "prefix_verification_seconds": 0.0004571000026771799,
+            "hard_capacity": 24,
+            "expected_fee": 22.12109375,
+            "expected_contacts": 22.12109375
+          },
+          {
+            "proposals": 512,
+            "cumulative_optimization_and_verification_seconds": 0.03845549999823561,
+            "prefix_verification_seconds": 0.0005670000027748756,
+            "hard_capacity": 24,
+            "expected_fee": 22.12109375,
+            "expected_contacts": 22.12109375
+          },
+          {
+            "proposals": 2048,
+            "cumulative_optimization_and_verification_seconds": 0.14577599999756785,
+            "prefix_verification_seconds": 0.0005848000000696629,
+            "hard_capacity": 24,
+            "expected_fee": 22.1142578125,
+            "expected_contacts": 22.1142578125
+          }
+        ],
+        "degree3_vertices": 0,
+        "structured_proposals": 0,
+        "original_graph_aware_fallback": true
+      },
+      "trajectory": [
+        {
+          "proposals": 0,
+          "hard_capacity": 24,
+          "expected_fee": 22.12890625,
+          "expected_contacts": 22.12890625,
+          "cumulative_end_to_end_seconds": 0.023960400001669768
+        },
+        {
+          "proposals": 32,
+          "cumulative_optimization_and_verification_seconds": 0.0027094999968539923,
+          "prefix_verification_seconds": 0.00042460000258870423,
+          "hard_capacity": 24,
+          "expected_fee": 22.125,
+          "expected_contacts": 22.125,
+          "cumulative_end_to_end_seconds": 0.02666989999852376
+        },
+        {
+          "proposals": 128,
+          "cumulative_optimization_and_verification_seconds": 0.008401200000662357,
+          "prefix_verification_seconds": 0.0004571000026771799,
+          "hard_capacity": 24,
+          "expected_fee": 22.12109375,
+          "expected_contacts": 22.12109375,
+          "cumulative_end_to_end_seconds": 0.032361600002332125
+        },
+        {
+          "proposals": 512,
+          "cumulative_optimization_and_verification_seconds": 0.03845549999823561,
+          "prefix_verification_seconds": 0.0005670000027748756,
+          "hard_capacity": 24,
+          "expected_fee": 22.12109375,
+          "expected_contacts": 22.12109375,
+          "cumulative_end_to_end_seconds": 0.06241589999990538
+        },
+        {
+          "proposals": 2048,
+          "cumulative_optimization_and_verification_seconds": 0.14577599999756785,
+          "prefix_verification_seconds": 0.0005848000000696629,
+          "hard_capacity": 24,
+          "expected_fee": 22.1142578125,
+          "expected_contacts": 22.1142578125,
+          "cumulative_end_to_end_seconds": 0.16973639999923762
+        },
+        {
+          "proposals": 2048,
+          "hard_capacity": 24,
+          "expected_fee": 22.1142578125,
+          "expected_contacts": 22.1142578125,
+          "cumulative_end_to_end_seconds": 0.25902879999921424,
+          "final_phase_endpoint": true
+        }
+      ],
+      "route_generation_seconds": [
+        4.799999442184344e-05,
+        1.630000042496249e-05,
+        1.2800002878066152e-05,
+        1.1699994502123445e-05,
+        1.2099997547920793e-05,
+        1.1900003300979733e-05,
+        1.170000177808106e-05,
+        1.1600001016631722e-05,
+        1.1600001016631722e-05,
+        1.1900003300979733e-05,
+        1.1799995263572782e-05,
+        1.1800002539530396e-05,
+        1.1699994502123445e-05,
+        1.170000177808106e-05,
+        1.1800002539530396e-05,
+        1.1800002539530396e-05,
+        1.170000177808106e-05,
+        1.1599993740674108e-05,
+        1.1500000255182385e-05,
+        1.1500000255182385e-05,
+        1.1600001016631722e-05,
+        1.1600001016631722e-05,
+        1.1500000255182385e-05,
+        1.1600001016631722e-05,
+        1.170000177808106e-05,
+        1.1600001016631722e-05,
+        1.1800002539530396e-05,
+        1.189999602502212e-05,
+        1.219999830937013e-05,
+        1.2099997547920793e-05,
+        1.170000177808106e-05,
+        1.1999996786471456e-05
+      ],
+      "weighted_screen_seconds": 0.00018740000086836517,
+      "weighted_lower_bound": 21.12197114097415,
+      "prospective_fee_opportunity_upper": 1.0107188118732362,
+      "screen_decisions": []
+    },
+    {
+      "seed": 20261203,
+      "fee_scenario": "fixed_hash_fee",
+      "method": "degree3_xor",
+      "people": 24,
+      "queries": 512,
+      "hard_capacity": 24,
+      "expected_contacts": 22.1142578125,
+      "expected_fee": 26.166015625,
+      "complete_support_contact_histogram": {
+        "22": 376,
+        "21": 220,
+        "23": 285,
+        "24": 86,
+        "20": 51,
+        "19": 6
+      },
+      "support": 1024,
+      "moment_certificate": "all codes nonzero/distinct; complete exact affine-character support accumulation",
+      "preprocessing_seconds": 0.024000799996429123,
+      "policy_and_final_verification_seconds": 0.13660369999706745,
+      "end_to_end_policy_seconds": 0.16060449999349657,
+      "initial_full_support_verification_seconds": 0.0005227000001468696,
+      "final_full_support_verification_seconds": 0.0005163000023458153,
+      "optimization": {
+        "optimization_wall_seconds": 0.13438899999891873,
+        "optimization_cpu_seconds": 0.140625,
+        "proposals": 2048,
+        "accepted": 1889,
+        "time_budget_seconds": 10.0,
+        "time_limit_reached": false,
+        "trace": [
+          {
+            "proposals": 32,
+            "cumulative_optimization_and_verification_seconds": 0.0026713999977800995,
+            "prefix_verification_seconds": 0.0004884000009042211,
+            "hard_capacity": 24,
+            "expected_fee": 26.173828125,
+            "expected_contacts": 22.125
+          },
+          {
+            "proposals": 128,
+            "cumulative_optimization_and_verification_seconds": 0.008229999999457505,
+            "prefix_verification_seconds": 0.0003943999981856905,
+            "hard_capacity": 24,
+            "expected_fee": 26.169921875,
+            "expected_contacts": 22.12109375
+          },
+          {
+            "proposals": 512,
+            "cumulative_optimization_and_verification_seconds": 0.03428410000196891,
+            "prefix_verification_seconds": 0.00045039999531582,
+            "hard_capacity": 24,
+            "expected_fee": 26.169921875,
+            "expected_contacts": 22.12109375
+          },
+          {
+            "proposals": 2048,
+            "cumulative_optimization_and_verification_seconds": 0.13438219999807188,
+            "prefix_verification_seconds": 0.0005161000008229166,
+            "hard_capacity": 24,
+            "expected_fee": 26.166015625,
+            "expected_contacts": 22.1142578125
+          }
+        ],
+        "degree3_vertices": 0,
+        "structured_proposals": 0,
+        "original_graph_aware_fallback": true
+      },
+      "trajectory": [
+        {
+          "proposals": 0,
+          "hard_capacity": 24,
+          "expected_fee": 26.181640625,
+          "expected_contacts": 22.12890625,
+          "cumulative_end_to_end_seconds": 0.024000799996429123
+        },
+        {
+          "proposals": 32,
+          "cumulative_optimization_and_verification_seconds": 0.0026713999977800995,
+          "prefix_verification_seconds": 0.0004884000009042211,
+          "hard_capacity": 24,
+          "expected_fee": 26.173828125,
+          "expected_contacts": 22.125,
+          "cumulative_end_to_end_seconds": 0.026672199994209222
+        },
+        {
+          "proposals": 128,
+          "cumulative_optimization_and_verification_seconds": 0.008229999999457505,
+          "prefix_verification_seconds": 0.0003943999981856905,
+          "hard_capacity": 24,
+          "expected_fee": 26.169921875,
+          "expected_contacts": 22.12109375,
+          "cumulative_end_to_end_seconds": 0.03223079999588663
+        },
+        {
+          "proposals": 512,
+          "cumulative_optimization_and_verification_seconds": 0.03428410000196891,
+          "prefix_verification_seconds": 0.00045039999531582,
+          "hard_capacity": 24,
+          "expected_fee": 26.169921875,
+          "expected_contacts": 22.12109375,
+          "cumulative_end_to_end_seconds": 0.05828489999839803
+        },
+        {
+          "proposals": 2048,
+          "cumulative_optimization_and_verification_seconds": 0.13438219999807188,
+          "prefix_verification_seconds": 0.0005161000008229166,
+          "hard_capacity": 24,
+          "expected_fee": 26.166015625,
+          "expected_contacts": 22.1142578125,
+          "cumulative_end_to_end_seconds": 0.158382999994501
+        },
+        {
+          "proposals": 2048,
+          "hard_capacity": 24,
+          "expected_fee": 26.166015625,
+          "expected_contacts": 22.1142578125,
+          "cumulative_end_to_end_seconds": 0.16060449999349657,
+          "final_phase_endpoint": true
+        }
+      ],
+      "route_generation_seconds": [
+        3.0499999411404133e-05,
+        1.5200006600935012e-05,
+        1.340000017080456e-05,
+        1.290000363951549e-05,
+        1.2800002878066152e-05,
+        1.2799995602108538e-05,
+        1.2600001355167478e-05,
+        1.2700002116616815e-05,
+        1.2600001355167478e-05,
+        1.2899996363557875e-05,
+        1.290000363951549e-05,
+        1.2799995602108538e-05,
+        1.2800002878066152e-05,
+        1.2700002116616815e-05,
+        1.2600001355167478e-05,
+        1.2599994079209864e-05,
+        1.2500000593718141e-05,
+        1.2700002116616815e-05,
+        7.810000533936545e-05,
+        4.060000355821103e-05,
+        1.4599994756281376e-05,
+        1.3900003978051245e-05,
+        1.2600001355167478e-05,
+        1.2399999832268804e-05,
+        1.2599994079209864e-05,
+        1.3600001693703234e-05,
+        1.2800002878066152e-05,
+        1.2399999832268804e-05,
+        1.2299999070819467e-05,
+        1.2600001355167478e-05,
+        1.2600001355167478e-05,
+        1.2399999832268804e-05
+      ],
+      "weighted_screen_seconds": 0.0002277999956277199,
+      "weighted_lower_bound": 25.284125414756808,
+      "prospective_fee_opportunity_upper": 0.9023062315843247,
+      "screen_decisions": []
+    },
+    {
+      "seed": 20261204,
+      "fee_scenario": "unit",
+      "method": "degree3_xor",
+      "people": 24,
+      "queries": 512,
+      "hard_capacity": 24,
+      "expected_contacts": 22.1025390625,
+      "expected_fee": 22.1025390625,
+      "complete_support_contact_histogram": {
+        "22": 390,
+        "21": 214,
+        "24": 82,
+        "23": 278,
+        "20": 57,
+        "19": 3
+      },
+      "support": 1024,
+      "moment_certificate": "all codes nonzero/distinct; complete exact affine-character support accumulation",
+      "preprocessing_seconds": 0.012461599995731376,
+      "policy_and_final_verification_seconds": 0.1375181999974302,
+      "end_to_end_policy_seconds": 0.14997979999316158,
+      "initial_full_support_verification_seconds": 0.00044209999759914353,
+      "final_full_support_verification_seconds": 0.0004830000034417026,
+      "optimization": {
+        "optimization_wall_seconds": 0.13530789999640547,
+        "optimization_cpu_seconds": 0.140625,
+        "proposals": 2048,
+        "accepted": 1897,
+        "time_budget_seconds": 10.0,
+        "time_limit_reached": false,
+        "trace": [
+          {
+            "proposals": 32,
+            "cumulative_optimization_and_verification_seconds": 0.002752599997620564,
+            "prefix_verification_seconds": 0.0004533000028459355,
+            "hard_capacity": 24,
+            "expected_fee": 22.1328125,
+            "expected_contacts": 22.1328125
+          },
+          {
+            "proposals": 128,
+            "cumulative_optimization_and_verification_seconds": 0.00929809999797726,
+            "prefix_verification_seconds": 0.0005673000050592236,
+            "hard_capacity": 24,
+            "expected_fee": 22.125,
+            "expected_contacts": 22.125
+          },
+          {
+            "proposals": 512,
+            "cumulative_optimization_and_verification_seconds": 0.03602300000056857,
+            "prefix_verification_seconds": 0.0004886999959126115,
+            "hard_capacity": 24,
+            "expected_fee": 22.12109375,
+            "expected_contacts": 22.12109375
+          },
+          {
+            "proposals": 2048,
+            "cumulative_optimization_and_verification_seconds": 0.13530109999555862,
+            "prefix_verification_seconds": 0.0005354000022634864,
+            "hard_capacity": 24,
+            "expected_fee": 22.1025390625,
+            "expected_contacts": 22.1025390625
+          }
+        ],
+        "degree3_vertices": 0,
+        "structured_proposals": 0,
+        "original_graph_aware_fallback": true
+      },
+      "trajectory": [
+        {
+          "proposals": 0,
+          "hard_capacity": 24,
+          "expected_fee": 22.1328125,
+          "expected_contacts": 22.1328125,
+          "cumulative_end_to_end_seconds": 0.012461599995731376
+        },
+        {
+          "proposals": 32,
+          "cumulative_optimization_and_verification_seconds": 0.002752599997620564,
+          "prefix_verification_seconds": 0.0004533000028459355,
+          "hard_capacity": 24,
+          "expected_fee": 22.1328125,
+          "expected_contacts": 22.1328125,
+          "cumulative_end_to_end_seconds": 0.01521419999335194
+        },
+        {
+          "proposals": 128,
+          "cumulative_optimization_and_verification_seconds": 0.00929809999797726,
+          "prefix_verification_seconds": 0.0005673000050592236,
+          "hard_capacity": 24,
+          "expected_fee": 22.125,
+          "expected_contacts": 22.125,
+          "cumulative_end_to_end_seconds": 0.021759699993708637
+        },
+        {
+          "proposals": 512,
+          "cumulative_optimization_and_verification_seconds": 0.03602300000056857,
+          "prefix_verification_seconds": 0.0004886999959126115,
+          "hard_capacity": 24,
+          "expected_fee": 22.12109375,
+          "expected_contacts": 22.12109375,
+          "cumulative_end_to_end_seconds": 0.04848459999629995
+        },
+        {
+          "proposals": 2048,
+          "cumulative_optimization_and_verification_seconds": 0.13530109999555862,
+          "prefix_verification_seconds": 0.0005354000022634864,
+          "hard_capacity": 24,
+          "expected_fee": 22.1025390625,
+          "expected_contacts": 22.1025390625,
+          "cumulative_end_to_end_seconds": 0.14776269999129
+        },
+        {
+          "proposals": 2048,
+          "hard_capacity": 24,
+          "expected_fee": 22.1025390625,
+          "expected_contacts": 22.1025390625,
+          "cumulative_end_to_end_seconds": 0.14997979999316158,
+          "final_phase_endpoint": true
+        }
+      ],
+      "route_generation_seconds": [
+        3.4500000765547156e-05,
+        1.5600002370774746e-05,
+        1.4599994756281376e-05,
+        1.3700002455152571e-05,
+        1.3600001693703234e-05,
+        1.3500000932253897e-05,
+        1.3499993656296283e-05,
+        1.340000017080456e-05,
+        1.340000017080456e-05,
+        1.3699995179194957e-05,
+        1.3600001693703234e-05,
+        1.3500000932253897e-05,
+        1.3699995179194957e-05,
+        1.340000017080456e-05,
+        1.3700002455152571e-05,
+        1.3500000932253897e-05,
+        1.3500000932253897e-05,
+        1.359999441774562e-05,
+        1.3500000932253897e-05,
+        1.3600001693703234e-05,
+        1.3500000932253897e-05,
+        1.3600001693703234e-05,
+        1.340000017080456e-05,
+        1.3499993656296283e-05,
+        1.340000017080456e-05,
+        1.3699995179194957e-05,
+        1.340000017080456e-05,
+        1.3600001693703234e-05,
+        1.340000017080456e-05,
+        1.3399992894846946e-05,
+        1.3500000932253897e-05,
+        1.3500000932253897e-05
+      ],
+      "weighted_screen_seconds": 0.00015499999426538125,
+      "weighted_lower_bound": 21.12197114097415,
+      "prospective_fee_opportunity_upper": 1.0107188118732362,
+      "screen_decisions": []
+    },
+    {
+      "seed": 20261204,
+      "fee_scenario": "fixed_hash_fee",
+      "method": "degree3_xor",
+      "people": 24,
+      "queries": 512,
+      "hard_capacity": 24,
+      "expected_contacts": 22.1025390625,
+      "expected_fee": 26.16552734375,
+      "complete_support_contact_histogram": {
+        "22": 390,
+        "21": 214,
+        "24": 82,
+        "23": 278,
+        "20": 57,
+        "19": 3
+      },
+      "support": 1024,
+      "moment_certificate": "all codes nonzero/distinct; complete exact affine-character support accumulation",
+      "preprocessing_seconds": 0.012468300003092736,
+      "policy_and_final_verification_seconds": 0.20631819999834988,
+      "end_to_end_policy_seconds": 0.21878650000144262,
+      "initial_full_support_verification_seconds": 0.00044209999759914353,
+      "final_full_support_verification_seconds": 0.0005520999984582886,
+      "optimization": {
+        "optimization_wall_seconds": 0.13691970000218134,
+        "optimization_cpu_seconds": 0.140625,
+        "proposals": 2048,
+        "accepted": 1897,
+        "time_budget_seconds": 10.0,
+        "time_limit_reached": false,
+        "trace": [
+          {
+            "proposals": 32,
+            "cumulative_optimization_and_verification_seconds": 0.0027740000004996546,
+            "prefix_verification_seconds": 0.0004485000026761554,
+            "hard_capacity": 24,
+            "expected_fee": 26.189453125,
+            "expected_contacts": 22.1328125
+          },
+          {
+            "proposals": 128,
+            "cumulative_optimization_and_verification_seconds": 0.008955199999036267,
+            "prefix_verification_seconds": 0.0004458999974303879,
+            "hard_capacity": 24,
+            "expected_fee": 26.177734375,
+            "expected_contacts": 22.125
+          },
+          {
+            "proposals": 512,
+            "cumulative_optimization_and_verification_seconds": 0.036012399999890476,
+            "prefix_verification_seconds": 0.0005326000027707778,
+            "hard_capacity": 24,
+            "expected_fee": 26.17578125,
+            "expected_contacts": 22.12109375
+          },
+          {
+            "proposals": 2048,
+            "cumulative_optimization_and_verification_seconds": 0.1369115999987116,
+            "prefix_verification_seconds": 0.0006004000024404377,
+            "hard_capacity": 24,
+            "expected_fee": 26.16552734375,
+            "expected_contacts": 22.1025390625
+          }
+        ],
+        "degree3_vertices": 0,
+        "structured_proposals": 0,
+        "original_graph_aware_fallback": true
+      },
+      "trajectory": [
+        {
+          "proposals": 0,
+          "hard_capacity": 24,
+          "expected_fee": 26.189453125,
+          "expected_contacts": 22.1328125,
+          "cumulative_end_to_end_seconds": 0.012468300003092736
+        },
+        {
+          "proposals": 32,
+          "cumulative_optimization_and_verification_seconds": 0.0027740000004996546,
+          "prefix_verification_seconds": 0.0004485000026761554,
+          "hard_capacity": 24,
+          "expected_fee": 26.189453125,
+          "expected_contacts": 22.1328125,
+          "cumulative_end_to_end_seconds": 0.01524230000359239
+        },
+        {
+          "proposals": 128,
+          "cumulative_optimization_and_verification_seconds": 0.008955199999036267,
+          "prefix_verification_seconds": 0.0004458999974303879,
+          "hard_capacity": 24,
+          "expected_fee": 26.177734375,
+          "expected_contacts": 22.125,
+          "cumulative_end_to_end_seconds": 0.021423500002129003
+        },
+        {
+          "proposals": 512,
+          "cumulative_optimization_and_verification_seconds": 0.036012399999890476,
+          "prefix_verification_seconds": 0.0005326000027707778,
+          "hard_capacity": 24,
+          "expected_fee": 26.17578125,
+          "expected_contacts": 22.12109375,
+          "cumulative_end_to_end_seconds": 0.04848070000298321
+        },
+        {
+          "proposals": 2048,
+          "cumulative_optimization_and_verification_seconds": 0.1369115999987116,
+          "prefix_verification_seconds": 0.0006004000024404377,
+          "hard_capacity": 24,
+          "expected_fee": 26.16552734375,
+          "expected_contacts": 22.1025390625,
+          "cumulative_end_to_end_seconds": 0.14937990000180434
+        },
+        {
+          "proposals": 2048,
+          "hard_capacity": 24,
+          "expected_fee": 26.16552734375,
+          "expected_contacts": 22.1025390625,
+          "cumulative_end_to_end_seconds": 0.21878650000144262,
+          "final_phase_endpoint": true
+        }
+      ],
+      "route_generation_seconds": [
+        6.890000076964498e-05,
+        2.4300003133248538e-05,
+        2.2899999748915434e-05,
+        2.130000211764127e-05,
+        2.1500003640539944e-05,
+        2.1200001356191933e-05,
+        2.1299994841683656e-05,
+        2.149999636458233e-05,
+        2.1100000594742596e-05,
+        2.130000211764127e-05,
+        2.0899999071843922e-05,
+        2.1400002879090607e-05,
+        2.119999408023432e-05,
+        2.0899999071843922e-05,
+        2.1400002879090607e-05,
+        2.1200001356191933e-05,
+        2.099999983329326e-05,
+        2.099999983329326e-05,
+        2.1200001356191933e-05,
+        2.099999983329326e-05,
+        2.1100000594742596e-05,
+        2.0799998310394585e-05,
+        2.0899999071843922e-05,
+        2.1100000594742596e-05,
+        2.2799998987466097e-05,
+        2.1700005163438618e-05,
+        2.099999983329326e-05,
+        2.099999983329326e-05,
+        2.0699997548945248e-05,
+        2.1200001356191933e-05,
+        2.0899999071843922e-05,
+        2.0899999071843922e-05
+      ],
+      "weighted_screen_seconds": 0.00016170000162674114,
+      "weighted_lower_bound": 25.284125414756808,
+      "prospective_fee_opportunity_upper": 0.9023062315843247,
+      "screen_decisions": []
+    }
+  ],
+  "whole_worker_seconds": 0.7509419999987585,
+  "process_memory": {
+    "peak_working_set_bytes": 35373056,
+    "working_set_bytes": 35373056,
+    "peak_commit_bytes": 21442560
+  },
+  "route_samples_define_capacity": false
+}

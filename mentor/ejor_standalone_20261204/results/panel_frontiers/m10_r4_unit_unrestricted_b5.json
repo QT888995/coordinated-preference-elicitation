@@ -1,0 +1,155 @@
+{
+  "status": "optimal",
+  "value": "49/10",
+  "probabilities": [
+    "1/50",
+    "1/50",
+    "1/50",
+    "1/50",
+    "9/10",
+    "1/50"
+  ],
+  "equality_dual": [
+    "16",
+    "27/19",
+    "6/19",
+    "3/19",
+    "27/19",
+    "-3/19",
+    "-2/57",
+    "-1/57",
+    "-3/19",
+    "-1/19",
+    "-2/57",
+    "-6/19",
+    "1/57",
+    "-1/19",
+    "-2/57"
+  ],
+  "inequality_dual": [],
+  "all_column_dual_slacks_nonnegative": true,
+  "exact_primal_dual_equality": true,
+  "dual_reconstruction_repaired": false,
+  "p": 5,
+  "m": 10,
+  "r": 4,
+  "action_count": 5,
+  "enumerated_states": 1001,
+  "allowed_states": 1001,
+  "fees": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "limits": [
+    10,
+    10,
+    10,
+    10,
+    10
+  ],
+  "capacity_budget": 5,
+  "reserve": null,
+  "premium": "0",
+  "alpha": null,
+  "counts": [
+    [
+      0,
+      0,
+      0,
+      0,
+      10
+    ],
+    [
+      0,
+      0,
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      0,
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      10,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "expected_fee": "49/10",
+  "expected_active": "49/10",
+  "active_distribution": {
+    "4": "1/10",
+    "5": "9/10"
+  },
+  "hard_capacity": 5,
+  "personal_maximum": [
+    10,
+    10,
+    10,
+    10,
+    10
+  ],
+  "certified_overlap_and_query_margins": true,
+  "case": "m10_r4_unit_unrestricted_b5",
+  "fee_id": "unit",
+  "limit_id": "unrestricted",
+  "independent_expected_fee": "9765624/1953125",
+  "independent_expected_active": "9765624/1953125",
+  "independent_hard_capacity": 5,
+  "independent_feasible": true,
+  "reviewer_symmetric_baseline": {
+    "status": "optimal",
+    "value": "49/10",
+    "probabilities": [
+      "1/10",
+      "9/10"
+    ],
+    "equality_dual": [
+      "41/8",
+      "-1/80"
+    ],
+    "inequality_dual": [],
+    "all_column_dual_slacks_nonnegative": true,
+    "exact_primal_dual_equality": true,
+    "dual_reconstruction_repaired": false,
+    "occupancies": [
+      [
+        0,
+        0,
+        0,
+        0,
+        10
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ]
+  }
+}

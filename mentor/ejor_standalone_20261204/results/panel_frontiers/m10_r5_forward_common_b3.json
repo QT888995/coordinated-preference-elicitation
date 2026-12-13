@@ -1,0 +1,40 @@
+{
+  "status": "infeasible",
+  "farkas": [
+    "-1"
+  ],
+  "negative_rhs": "-1",
+  "all_column_slacks_nonnegative": true,
+  "reason": "empty allowed support cannot normalize to one",
+  "p": 5,
+  "m": 10,
+  "r": 5,
+  "action_count": 1,
+  "enumerated_states": 1,
+  "allowed_states": 0,
+  "fees": [
+    "1/2",
+    "1",
+    "1",
+    "2",
+    "4"
+  ],
+  "limits": [
+    10,
+    10,
+    10,
+    10,
+    10
+  ],
+  "capacity_budget": 3,
+  "reserve": null,
+  "premium": "0",
+  "alpha": null,
+  "case": "m10_r5_forward_common_b3",
+  "fee_id": "forward",
+  "limit_id": "common",
+  "independent_expected_fee": "17/2",
+  "independent_expected_active": "5",
+  "independent_hard_capacity": 5,
+  "independent_feasible": false
+}

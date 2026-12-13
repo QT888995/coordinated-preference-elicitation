@@ -1,0 +1,110 @@
+"""Same character law, with bounded-memory exact inactivity accumulation."""
+import time,json
+import numpy as np
+from character_design import Design,seed_solutions,BASE,write
+
+def affine_basis(rows):
+ basis={}
+ for c,b in rows:
+  c,b=int(c),int(b)
+  while c:
+   pivot=c.bit_length()-1
+   if pivot in basis:c^=basis[pivot][0];b^=basis[pivot][1]
+   else:basis[pivot]=(c,b);break
+  if not c and b:return None
+ return list(basis.values())
+
+def walsh(values):
+ out=values.copy();h=1
+ while h<len(out):
+  rows=out.reshape(-1,2*h);left=rows[:,:h].copy();right=rows[:,h:].copy();rows[:,:h]=left+right;rows[:,h:]=left-right;h*=2
+ return out
+
+class CompactDesign(Design):
+ def certify(self,codes,flips,weights=None):
+  assert len(set(map(int,codes)))==self.m and 0<int(np.min(codes))<=int(np.max(codes))<self.N
+  weights=np.ones(self.n,dtype=np.int64) if weights is None else np.asarray(weights);assert np.issubdtype(weights.dtype,np.integer),'Use integer half-units; currency floats must not be truncated.'
+  assert len(weights)==self.n and np.all(weights>=0);assert sum(map(int,weights))*self.N<2**62;weights=weights.astype(np.int64,copy=False)
+  fourier=np.zeros(self.N,dtype=np.int64);direct=np.zeros(self.N,dtype=np.int64);counts=np.zeros(self.n,dtype=np.int64)
+  for v in range(self.n):
+   basis=affine_basis((codes[e],b^int(flips[e])) for e,b in self.inc[v])
+   if basis is None:continue
+   rank=len(basis);counts[v]=self.N>>rank
+   if rank<=self.k-rank:
+    chars=np.array([0],dtype=np.uint32);signs=np.array([1],dtype=np.int64)
+    for c,b in basis:chars=np.concatenate((chars,chars^c));signs=np.concatenate((signs,signs*(-1 if b else 1)))
+    fourier[chars]+=signs*int(counts[v])*int(weights[v])
+   else:direct[seed_solutions(basis,self.k)]+=weights[v]
+  transformed=walsh(fourier);assert not np.any(transformed%self.N)
+  inactive=direct+transformed//self.N;assert np.all(inactive>=0) and np.all(inactive<=weights.sum());assert int(inactive.sum())==int(counts@weights)
+  return counts,inactive
+
+ def optimize(self,codes,flips,initial,method,fees,seed,seconds=10.,proposals=1000,checkpoints=()):
+  assert np.issubdtype(fees.dtype,np.integer) and fees.min()>0
+  started=time.perf_counter();cpu=time.process_time();rng=np.random.default_rng(seed);codes=codes.copy();flips=flips.copy();counts=initial[0].copy();inactive=initial[1].copy();used=set(map(int,codes));fee_num=self.N*int(sum(fees))-int(counts@fees);score=(self.n-int(inactive.min()),fee_num)
+  degree3=np.flatnonzero(self.degree==3) if method=='degree3_xor' else np.empty(0,dtype=int);structured=bool(len(degree3));owners={int(c):i for i,c in enumerate(codes)} if structured else None;effective='graph_aware' if method=='degree3_xor' and not structured else method
+  priority=self.degree[self.edges].sum(1) if effective=='degree_greedy' else fees[self.edges].sum(1);order=np.argsort(-priority,kind='stable');accepted=tried=0;trace=[]
+  def record():
+   t=time.perf_counter();other=self.certify(codes,flips);assert np.array_equal(other[0],counts) and np.array_equal(other[1],inactive)
+   trace.append({'proposals':tried,'cumulative_optimization_and_verification_seconds':time.perf_counter()-started,'prefix_verification_seconds':time.perf_counter()-t,'hard_capacity':score[0],'expected_fee':fee_num/(2*self.N),'expected_contacts':self.n-float(counts.sum())/self.N})
+  for step in range(proposals):
+   if time.perf_counter()-started>=seconds:break
+   if structured:
+    vertex=int(degree3[int(rng.integers(len(degree3)))]);inc=self.inc[vertex];target=int(rng.integers(3));i=inc[target][0];other=[e for e,b in inc if e!=i];desired=int(codes[other[0]])^int(codes[other[1]]);j=owners.get(desired);assert desired and j not in other
+    changed=[i]+([j] if j is not None and j!=i else []);oldcode={e:int(codes[e]) for e in changed};oldflip=int(flips[i]);op=None
+   else:
+    i=int(order[step%self.m]) if effective!='graph_aware' else int(rng.integers(self.m));changed=[i];oldcode={i:int(codes[i])};oldflip=int(flips[i]);op=rng.random() if effective=='graph_aware' else 0.
+    if op>=.5 and (op<.75 or self.m==self.N-1):j=int(rng.integers(self.m-1));j+=j>=i;changed.append(j);oldcode[j]=int(codes[j])
+   affected=np.unique(self.edges[changed]);oldsets={int(v):self.inactive(int(v),codes,flips) for v in affected}
+   if structured:
+    if len(changed)==2:codes[i],codes[j]=codes[j],codes[i]
+    else:codes[i]=desired
+    rhs=0
+    for e,b in inc:rhs^=b^int(flips[e])
+    flips[i]^=rhs
+   elif op<.5:flips[i]^=1
+   elif len(changed)==2:codes[i],codes[changed[1]]=codes[changed[1]],codes[i]
+   else:
+    c=int(rng.integers(1,self.N))
+    while c in used:c=int(rng.integers(1,self.N))
+    codes[i]=c
+   newsets={int(v):self.inactive(int(v),codes,flips) for v in affected};new_num=fee_num
+   if structured:assert len(newsets[vertex])==self.N//4
+   for v,s in newsets.items():inactive[oldsets[v]]-=1;inactive[s]+=1;new_num+=int(fees[v])*(len(oldsets[v])-len(s))
+   candidate=(self.n-int(inactive.min()),new_num);tried+=1
+   if candidate<=score:
+    for v,s in newsets.items():counts[v]=len(s)
+    if len(changed)==1 and int(codes[i])!=oldcode[i]:
+     used.remove(oldcode[i]);used.add(int(codes[i]))
+     if owners is not None:owners.pop(oldcode[i])
+    if owners is not None:
+     for e in changed:owners[int(codes[e])]=e
+    score=candidate;fee_num=new_num;accepted+=1
+   else:
+    for v,s in newsets.items():inactive[s]-=1;inactive[oldsets[v]]+=1
+    for e,c in oldcode.items():codes[e]=c
+    flips[i]=oldflip
+   if tried in checkpoints:record()
+  if checkpoints and (not trace or trace[-1]['proposals']!=tried):record()
+  return codes,flips,counts,inactive,{'optimization_wall_seconds':time.perf_counter()-started,'optimization_cpu_seconds':time.process_time()-cpu,'proposals':tried,'accepted':accepted,'time_budget_seconds':seconds,'time_limit_reached':tried<proposals,'trace':trace,'degree3_vertices':len(degree3),'structured_proposals':tried if structured else 0,'original_graph_aware_fallback':method=='degree3_xor' and not structured}
+
+def selfcheck():
+ rng=np.random.default_rng(20261203);cases=0
+ for n in range(2,9):
+  for extra in range(5):
+   edges=[(i,(i+1)%n) for i in range(n)]
+   for _ in range(extra):u,v=rng.choice(n,2,replace=False);edges.append((int(u),int(v)))
+   edges=np.array(edges,dtype=np.int32);d=CompactDesign(edges,n);old=Design(edges,n);codes=rng.choice(np.arange(1,d.N,dtype=np.uint32),d.m,replace=False);flips=rng.integers(0,2,d.m,dtype=np.int8);sets,hist=old.certify(codes,flips);counts,actual=d.certify(codes,flips)
+   assert np.array_equal(counts,[len(s) for s in sets]) and np.array_equal(actual,hist)
+   fees=rng.choice(np.array([1,2,4],dtype=np.int64),n);_,weighted=d.certify(codes,flips,fees);expected=np.zeros(d.N,dtype=np.int64)
+   for w,s in zip(fees,sets):expected[s]+=w
+   assert np.array_equal(weighted,expected)
+   for method in ['degree_greedy','fee_greedy','graph_aware']:
+    a=old.optimize(codes,flips,(sets,hist),method,fees,177,seconds=60,proposals=32);b=d.optimize(codes,flips,(counts,actual),method,fees,177,seconds=60,proposals=32,checkpoints=(8,32))
+    assert np.array_equal(a[0],b[0]) and np.array_equal(a[1],b[1]) and np.array_equal(a[3],b[3]);assert [x['proposals'] for x in b[4]['trace']]==[8,32]
+   cases+=1
+ try:d.certify(codes,flips,np.full(n,.5))
+ except AssertionError:pass
+ else:raise AssertionError('Fractional fees were silently truncated')
+ return {'passed':True,'full_seed_distributions_and_weighted_costs_checked':cases,'optimizer_prefixes_identical_to_reference':3*cases,'fractional_currency_input_rejected':True,'representation':'hybrid exact affine-character transform; on-demand changed-vertex seeds','contract_changed':False}
+if __name__=='__main__':report=selfcheck();write(BASE/'results/COMPACT_SELFCHECK.json',report);print(json.dumps(report))

@@ -1,0 +1,63 @@
+{
+  "status": "infeasible",
+  "farkas": [
+    "10055528917599998065812391876539595830437982369511114502562002/347023987879065936863584212932048805484556859025705741751797845",
+    "551994/88213181",
+    "52086/23612003",
+    "-69230/7871959",
+    "-1202289/91038835",
+    "205441/84153405",
+    "24500/6607101",
+    "898523/79005746",
+    "756981/75015611",
+    "-190268/27609451",
+    "-365902/37038797",
+    "-597921/68982284",
+    "-539991/52193441",
+    "-342703/39839698",
+    "-451549/64732379"
+  ],
+  "negative_rhs": "-800424424664472030333211831231261155898077617830520894904878615040157929195229732745627559769366/800424424664493532906164342702854662146459097909506006360270469648260560056128831966863321287125",
+  "all_column_slacks_nonnegative": true,
+  "p": 5,
+  "m": 32,
+  "r": 1,
+  "action_count": 5,
+  "enumerated_states": 58905,
+  "allowed_states": 2073,
+  "fees": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "limits": [
+    8,
+    8,
+    32,
+    32,
+    32
+  ],
+  "capacity_budget": 3,
+  "reserve": null,
+  "premium": "0",
+  "alpha": null,
+  "case": "m32_r1_unit_identity_b3",
+  "fee_id": "unit",
+  "limit_id": "identity",
+  "independent_expected_fee": "23264617621313253339009/4656612873077392578125",
+  "independent_expected_active": "23264617621313253339009/4656612873077392578125",
+  "independent_hard_capacity": 5,
+  "independent_feasible": false,
+  "reviewer_symmetric_baseline": {
+    "status": "infeasible",
+    "farkas": [
+      "-1",
+      "0"
+    ],
+    "negative_rhs": "-1",
+    "all_column_slacks_nonnegative": true,
+    "reason": "empty allowed support cannot normalize to one"
+  }
+}

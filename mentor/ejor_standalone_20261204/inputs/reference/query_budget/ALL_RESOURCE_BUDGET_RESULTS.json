@@ -1,0 +1,742 @@
+[
+  {
+    "track": "aesthetics",
+    "criteria": 5,
+    "r": 1,
+    "method": "independent",
+    "query_budget": 5,
+    "expected_activations": 3.361599999999999,
+    "capacity": 5,
+    "maximum_personal_load": 5,
+    "overflow_at_budgets_1_to_5": [
+      0.9984000000000022,
+      0.9024000000000021,
+      0.4224000000000008,
+      0.03840000000000002,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.03840000000000002,
+      0.7104000000000015,
+      0.9664000000000021,
+      0.9984000000000022,
+      1.0000000000000022
+    ],
+    "expected_activation_fees": [
+      3.361599999999999,
+      2.689280000000001,
+      4.370080000000002,
+      4.033920000000004
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      5.0,
+      8.3616,
+      21.807999999999993
+    ],
+    "encoded_states": 3125,
+    "distinct_routes": 3125
+  },
+  {
+    "track": "aesthetics",
+    "criteria": 5,
+    "r": 1,
+    "method": "budget_moment",
+    "query_budget": 5,
+    "expected_activations": 3.000000000000001,
+    "capacity": 3,
+    "maximum_personal_load": 2,
+    "overflow_at_budgets_1_to_5": [
+      1.0000000000000002,
+      1.0000000000000002,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      1.0000000000000002,
+      1.0000000000000002,
+      1.0000000000000002,
+      1.0000000000000002
+    ],
+    "expected_activation_fees": [
+      3.000000000000001,
+      2.400000000000001,
+      3.9000000000000017,
+      3.6000000000000014
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      5.0,
+      8.0,
+      20.000000000000004
+    ],
+    "encoded_states": 25,
+    "distinct_routes": 25
+  },
+  {
+    "track": "aesthetics",
+    "criteria": 5,
+    "r": 2,
+    "method": "independent",
+    "query_budget": 10,
+    "expected_activations": 4.611199999999817,
+    "capacity": 5,
+    "maximum_personal_load": 5,
+    "overflow_at_budgets_1_to_5": [
+      1.0000000000001354,
+      0.9999000000001355,
+      0.9759000000001281,
+      0.6354000000000238,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      0.020400000000000043,
+      0.587400000000009,
+      0.9489000000001198,
+      1.0000000000001354
+    ],
+    "expected_activation_fees": [
+      4.611199999999817,
+      3.688960000000338,
+      5.9945600000000105,
+      5.533440000000289
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      10.0,
+      14.611199999999817,
+      33.05599999999909
+    ],
+    "encoded_states": 100000,
+    "distinct_routes": 100000
+  },
+  {
+    "track": "aesthetics",
+    "criteria": 5,
+    "r": 2,
+    "method": "budget_moment",
+    "query_budget": 10,
+    "expected_activations": 4.000000000000007,
+    "capacity": 4,
+    "maximum_personal_load": 3,
+    "overflow_at_budgets_1_to_5": [
+      1.0000000000000018,
+      1.0000000000000018,
+      1.0000000000000018,
+      0.0,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      0.0,
+      1.0000000000000018,
+      1.0000000000000018,
+      1.0000000000000018
+    ],
+    "expected_activation_fees": [
+      4.000000000000007,
+      3.2000000000000153,
+      5.199999999999994,
+      4.799999999999998
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      10.0,
+      14.000000000000007,
+      30.000000000000036
+    ],
+    "encoded_states": 3600,
+    "distinct_routes": 3600
+  },
+  {
+    "track": "aesthetics",
+    "criteria": 5,
+    "r": 3,
+    "method": "independent",
+    "query_budget": 15,
+    "expected_activations": 4.948799999999609,
+    "capacity": 5,
+    "maximum_personal_load": 5,
+    "overflow_at_budgets_1_to_5": [
+      1.0000000000001354,
+      1.0000000000001354,
+      0.9999000000001355,
+      0.9489000000001198,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      0.0,
+      0.020400000000000043,
+      0.6354000000000238,
+      1.0000000000001354
+    ],
+    "expected_activation_fees": [
+      4.948799999999609,
+      3.959040000000511,
+      6.433439999999614,
+      5.938560000000372
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      15.0,
+      19.948799999999608,
+      39.74399999999804
+    ],
+    "encoded_states": 100000,
+    "distinct_routes": 100000
+  },
+  {
+    "track": "aesthetics",
+    "criteria": 5,
+    "r": 3,
+    "method": "budget_moment",
+    "query_budget": 15,
+    "expected_activations": 4.5,
+    "capacity": 5,
+    "maximum_personal_load": 4,
+    "overflow_at_budgets_1_to_5": [
+      0.9999999999999986,
+      0.9999999999999986,
+      0.9999999999999986,
+      0.4999999999999997,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      0.0,
+      0.4999999999999997,
+      0.9999999999999986,
+      0.9999999999999986
+    ],
+    "expected_activation_fees": [
+      4.5,
+      3.5999999999999988,
+      5.850000000000012,
+      5.399999999999999
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      15.0,
+      19.5,
+      37.5
+    ],
+    "encoded_states": 1800,
+    "distinct_routes": 1800
+  },
+  {
+    "track": "aesthetics",
+    "criteria": 5,
+    "r": 4,
+    "method": "independent",
+    "query_budget": 20,
+    "expected_activations": 4.998399999999983,
+    "capacity": 5,
+    "maximum_personal_load": 5,
+    "overflow_at_budgets_1_to_5": [
+      1.0000000000000022,
+      1.0000000000000022,
+      1.0000000000000022,
+      0.9984000000000022,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      0.0,
+      0.0,
+      0.03840000000000002,
+      1.0000000000000022
+    ],
+    "expected_activation_fees": [
+      4.998399999999983,
+      3.9987200000000085,
+      6.49792000000003,
+      5.998079999999985
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      20.0,
+      24.998399999999982,
+      44.99199999999992
+    ],
+    "encoded_states": 3125,
+    "distinct_routes": 3125
+  },
+  {
+    "track": "aesthetics",
+    "criteria": 5,
+    "r": 4,
+    "method": "budget_moment",
+    "query_budget": 20,
+    "expected_activations": 4.799999999999998,
+    "capacity": 5,
+    "maximum_personal_load": 5,
+    "overflow_at_budgets_1_to_5": [
+      1.0000000000000007,
+      1.0000000000000007,
+      1.0000000000000007,
+      0.8000000000000006,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      0.0,
+      0.0,
+      0.8000000000000006,
+      1.0000000000000007
+    ],
+    "expected_activation_fees": [
+      4.799999999999998,
+      3.8400000000000025,
+      6.239999999999996,
+      5.760000000000001
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      20.0,
+      24.799999999999997,
+      43.999999999999986
+    ],
+    "encoded_states": 125,
+    "distinct_routes": 125
+  },
+  {
+    "track": "aesthetics",
+    "criteria": 5,
+    "r": 5,
+    "method": "independent",
+    "query_budget": 25,
+    "expected_activations": 5.0,
+    "capacity": 5,
+    "maximum_personal_load": 5,
+    "overflow_at_budgets_1_to_5": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "expected_activation_fees": [
+      5.0,
+      4.0,
+      6.5,
+      6.0
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      25.0,
+      30.0,
+      50.0
+    ],
+    "encoded_states": 1,
+    "distinct_routes": 1
+  },
+  {
+    "track": "aesthetics",
+    "criteria": 5,
+    "r": 5,
+    "method": "budget_moment",
+    "query_budget": 25,
+    "expected_activations": 5.0,
+    "capacity": 5,
+    "maximum_personal_load": 5,
+    "overflow_at_budgets_1_to_5": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "expected_activation_fees": [
+      5.0,
+      4.0,
+      6.5,
+      6.0
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      25.0,
+      30.0,
+      50.0
+    ],
+    "encoded_states": 1,
+    "distinct_routes": 1
+  },
+  {
+    "track": "descriptions",
+    "criteria": 4,
+    "r": 1,
+    "method": "independent",
+    "query_budget": 4,
+    "expected_activations": 2.9519999999999995,
+    "capacity": 4,
+    "maximum_personal_load": 4,
+    "overflow_at_budgets_1_to_5": [
+      0.9919999999999993,
+      0.7679999999999997,
+      0.19200000000000003,
+      0.0,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.19200000000000003,
+      0.8639999999999994,
+      0.9919999999999993,
+      0.9999999999999993,
+      0.9999999999999993
+    ],
+    "expected_activation_fees": [
+      2.9519999999999995,
+      3.2472000000000003,
+      2.6568,
+      3.2472
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      4.0,
+      6.952,
+      18.759999999999998
+    ],
+    "encoded_states": 625,
+    "distinct_routes": 625
+  },
+  {
+    "track": "descriptions",
+    "criteria": 4,
+    "r": 1,
+    "method": "budget_moment",
+    "query_budget": 4,
+    "expected_activations": 2.8000000000000007,
+    "capacity": 3,
+    "maximum_personal_load": 2,
+    "overflow_at_budgets_1_to_5": [
+      1.0000000000000002,
+      0.8000000000000003,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      1.0000000000000002,
+      1.0000000000000002,
+      1.0000000000000002,
+      1.0000000000000002
+    ],
+    "expected_activation_fees": [
+      2.8000000000000007,
+      3.080000000000001,
+      2.520000000000001,
+      3.080000000000001
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      4.0,
+      6.800000000000001,
+      18.000000000000004
+    ],
+    "encoded_states": 25,
+    "distinct_routes": 25
+  },
+  {
+    "track": "descriptions",
+    "criteria": 4,
+    "r": 2,
+    "method": "independent",
+    "query_budget": 8,
+    "expected_activations": 4.352000000000028,
+    "capacity": 5,
+    "maximum_personal_load": 4,
+    "overflow_at_budgets_1_to_5": [
+      1.0000000000000122,
+      0.9990000000000122,
+      0.92100000000001,
+      0.4319999999999983,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      0.2489999999999994,
+      0.8730000000000087,
+      1.0000000000000122,
+      1.0000000000000122
+    ],
+    "expected_activation_fees": [
+      4.352000000000028,
+      4.787199999999999,
+      3.916800000000029,
+      4.787199999999992
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      8.0,
+      12.352000000000029,
+      29.76000000000014
+    ],
+    "encoded_states": 10000,
+    "distinct_routes": 10000
+  },
+  {
+    "track": "descriptions",
+    "criteria": 4,
+    "r": 2,
+    "method": "budget_moment",
+    "query_budget": 8,
+    "expected_activations": 4.000000000000007,
+    "capacity": 4,
+    "maximum_personal_load": 3,
+    "overflow_at_budgets_1_to_5": [
+      1.0000000000000018,
+      1.0000000000000018,
+      1.0000000000000018,
+      0.0,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      0.3999999999999999,
+      1.0000000000000018,
+      1.0000000000000018,
+      1.0000000000000018
+    ],
+    "expected_activation_fees": [
+      4.000000000000007,
+      4.399999999999995,
+      3.6000000000000063,
+      4.400000000000002
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      8.0,
+      12.000000000000007,
+      28.000000000000036
+    ],
+    "encoded_states": 3600,
+    "distinct_routes": 2520
+  },
+  {
+    "track": "descriptions",
+    "criteria": 4,
+    "r": 3,
+    "method": "independent",
+    "query_budget": 12,
+    "expected_activations": 4.872000000000011,
+    "capacity": 5,
+    "maximum_personal_load": 4,
+    "overflow_at_budgets_1_to_5": [
+      1.0000000000000122,
+      1.0000000000000122,
+      0.9990000000000122,
+      0.8730000000000087,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      0.0,
+      0.4319999999999983,
+      1.0000000000000122,
+      1.0000000000000122
+    ],
+    "expected_activation_fees": [
+      4.872000000000011,
+      5.359199999999968,
+      4.384800000000043,
+      5.359199999999971
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      12.0,
+      16.87200000000001,
+      36.360000000000056
+    ],
+    "encoded_states": 10000,
+    "distinct_routes": 10000
+  },
+  {
+    "track": "descriptions",
+    "criteria": 4,
+    "r": 3,
+    "method": "budget_moment",
+    "query_budget": 12,
+    "expected_activations": 4.5,
+    "capacity": 5,
+    "maximum_personal_load": 4,
+    "overflow_at_budgets_1_to_5": [
+      0.9999999999999986,
+      0.9999999999999986,
+      0.9999999999999986,
+      0.4999999999999997,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      0.0,
+      0.6999999999999993,
+      0.9999999999999986,
+      0.9999999999999986
+    ],
+    "expected_activation_fees": [
+      4.5,
+      4.950000000000002,
+      4.05,
+      4.95
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      12.0,
+      16.5,
+      34.5
+    ],
+    "encoded_states": 1800,
+    "distinct_routes": 1440
+  },
+  {
+    "track": "descriptions",
+    "criteria": 4,
+    "r": 4,
+    "method": "independent",
+    "query_budget": 16,
+    "expected_activations": 4.9920000000000035,
+    "capacity": 5,
+    "maximum_personal_load": 4,
+    "overflow_at_budgets_1_to_5": [
+      0.9999999999999993,
+      0.9999999999999993,
+      0.9999999999999993,
+      0.9919999999999993,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      0.0,
+      0.0,
+      0.9999999999999993,
+      0.9999999999999993
+    ],
+    "expected_activation_fees": [
+      4.9920000000000035,
+      5.4911999999999965,
+      4.492800000000002,
+      5.4911999999999965
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      16.0,
+      20.992000000000004,
+      40.96000000000002
+    ],
+    "encoded_states": 625,
+    "distinct_routes": 625
+  },
+  {
+    "track": "descriptions",
+    "criteria": 4,
+    "r": 4,
+    "method": "budget_moment",
+    "query_budget": 16,
+    "expected_activations": 4.799999999999998,
+    "capacity": 5,
+    "maximum_personal_load": 4,
+    "overflow_at_budgets_1_to_5": [
+      1.0000000000000007,
+      1.0000000000000007,
+      1.0000000000000007,
+      0.8000000000000006,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      0.0,
+      0.0,
+      1.0000000000000007,
+      1.0000000000000007
+    ],
+    "expected_activation_fees": [
+      4.799999999999998,
+      5.2800000000000065,
+      4.320000000000003,
+      5.2800000000000065
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      16.0,
+      20.799999999999997,
+      39.999999999999986
+    ],
+    "encoded_states": 125,
+    "distinct_routes": 125
+  },
+  {
+    "track": "descriptions",
+    "criteria": 4,
+    "r": 5,
+    "method": "independent",
+    "query_budget": 20,
+    "expected_activations": 5.0,
+    "capacity": 5,
+    "maximum_personal_load": 4,
+    "overflow_at_budgets_1_to_5": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "expected_activation_fees": [
+      5.0,
+      5.5,
+      4.5,
+      5.5
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      20.0,
+      25.0,
+      45.0
+    ],
+    "encoded_states": 1,
+    "distinct_routes": 1
+  },
+  {
+    "track": "descriptions",
+    "criteria": 4,
+    "r": 5,
+    "method": "budget_moment",
+    "query_budget": 20,
+    "expected_activations": 5.0,
+    "capacity": 5,
+    "maximum_personal_load": 4,
+    "overflow_at_budgets_1_to_5": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "personal_limit_feasibility_1_to_5": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "expected_activation_fees": [
+      5.0,
+      5.5,
+      4.5,
+      5.5
+    ],
+    "total_cost_query1_fixed0_1_5": [
+      20.0,
+      25.0,
+      45.0
+    ],
+    "encoded_states": 1,
+    "distinct_routes": 1
+  }
+]

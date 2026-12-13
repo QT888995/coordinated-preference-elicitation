@@ -1,0 +1,64 @@
+{
+  "status": "infeasible",
+  "farkas": [
+    "-1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "negative_rhs": "-1",
+  "all_column_slacks_nonnegative": true,
+  "reason": "empty allowed support cannot normalize to one",
+  "p": 5,
+  "m": 4,
+  "r": 4,
+  "action_count": 5,
+  "enumerated_states": 70,
+  "allowed_states": 0,
+  "fees": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "limits": [
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "capacity_budget": 2,
+  "reserve": null,
+  "premium": "0",
+  "alpha": null,
+  "case": "m04_r4_unit_unrestricted_b2",
+  "fee_id": "unit",
+  "limit_id": "unrestricted",
+  "independent_expected_fee": "624/125",
+  "independent_expected_active": "624/125",
+  "independent_hard_capacity": 5,
+  "independent_feasible": false,
+  "reviewer_symmetric_baseline": {
+    "status": "infeasible",
+    "farkas": [
+      "-1",
+      "0"
+    ],
+    "negative_rhs": "-1",
+    "all_column_slacks_nonnegative": true,
+    "reason": "empty allowed support cannot normalize to one"
+  }
+}

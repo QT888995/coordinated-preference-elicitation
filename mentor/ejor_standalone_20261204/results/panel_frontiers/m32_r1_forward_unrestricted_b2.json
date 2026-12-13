@@ -1,0 +1,62 @@
+{
+  "status": "infeasible",
+  "farkas": [
+    "125933541322621915771271308486946932/3656018364119449350019527812247829955",
+    "-460423/20050039",
+    "-250954/35324969",
+    "-460423/20050039",
+    "-1679998/55200887",
+    "460423/80200156",
+    "40391/98608710",
+    "460423/80200156",
+    "1274167/96443887",
+    "-90823/94186641",
+    "-381642/47536949",
+    "-617398/47258471",
+    "-90823/94186641",
+    "-15377/9463064",
+    "-617398/47258471"
+  ],
+  "negative_rhs": "-9942584064401128607812460212197870359972515714869865220363591627256/9942584064405173974989900021782645301416366017042524214038624268625",
+  "all_column_slacks_nonnegative": true,
+  "p": 5,
+  "m": 32,
+  "r": 1,
+  "action_count": 5,
+  "enumerated_states": 58905,
+  "allowed_states": 315,
+  "fees": [
+    "1/2",
+    "1",
+    "1",
+    "2",
+    "4"
+  ],
+  "limits": [
+    32,
+    32,
+    32,
+    32,
+    32
+  ],
+  "capacity_budget": 2,
+  "reserve": null,
+  "premium": "0",
+  "alpha": null,
+  "case": "m32_r1_forward_unrestricted_b2",
+  "fee_id": "forward",
+  "limit_id": "unrestricted",
+  "independent_expected_fee": "395498499562325306763153/46566128730773925781250",
+  "independent_expected_active": "23264617621313253339009/4656612873077392578125",
+  "independent_hard_capacity": 5,
+  "independent_feasible": false,
+  "reviewer_symmetric_baseline": {
+    "status": "infeasible",
+    "farkas": [
+      "-75/44",
+      "5/1408"
+    ],
+    "negative_rhs": "-1",
+    "all_column_slacks_nonnegative": true
+  }
+}

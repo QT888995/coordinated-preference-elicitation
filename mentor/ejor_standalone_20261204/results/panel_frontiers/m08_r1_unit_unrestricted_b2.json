@@ -1,0 +1,62 @@
+{
+  "status": "infeasible",
+  "farkas": [
+    "1250/977",
+    "-2500/2931",
+    "-2125/2931",
+    "-1900/2931",
+    "-4375/7816",
+    "625/2931",
+    "875/5862",
+    "325/2931",
+    "625/7816",
+    "125/2931",
+    "200/2931",
+    "625/7816",
+    "200/2931",
+    "625/7816",
+    "625/7816"
+  ],
+  "negative_rhs": "-1",
+  "all_column_slacks_nonnegative": true,
+  "p": 5,
+  "m": 8,
+  "r": 1,
+  "action_count": 5,
+  "enumerated_states": 495,
+  "allowed_states": 75,
+  "fees": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "limits": [
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "capacity_budget": 2,
+  "reserve": null,
+  "premium": "0",
+  "alpha": null,
+  "case": "m08_r1_unit_unrestricted_b2",
+  "fee_id": "unit",
+  "limit_id": "unrestricted",
+  "independent_expected_fee": "325089/78125",
+  "independent_expected_active": "325089/78125",
+  "independent_hard_capacity": 5,
+  "independent_feasible": false,
+  "reviewer_symmetric_baseline": {
+    "status": "infeasible",
+    "farkas": [
+      "-15/8",
+      "5/64"
+    ],
+    "negative_rhs": "-1",
+    "all_column_slacks_nonnegative": true
+  }
+}

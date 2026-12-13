@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "frozen_utc": "2026-12-01T01:16:24.379192+00:00",
+  "metric_sanity_passed": true,
+  "evaluation_values_or_predictions_read": false,
+  "files_sha256": {
+    "freeze_compact.py": "3b95cbc796bfcd372495d686fb59ec767af56bb0287955e841e8a29901acc99b",
+    "prepare_compact_base.py": "092924c343946846c7b0628055e19787a35df122ebcccd2ca57400cf702adaf3",
+    "predict_compact.py": "1b4a31da47a99d265309fdd3775f4c516712b851d8019c4d0a73981b22a3585b",
+    "evaluate_compact.py": "b61306c4aeaae81fae2ab236786000f5997e36985b8af4e03f573b2f8c47b43b",
+    "check_compact_evaluation.py": "3950eedefe4a7940398028fd605581de340fe88cba99218c16da1b7f323f8dbc",
+    "T8_COMPACT_TRAINING_PROTOCOL.md": "86d58dd020f29fda5a21342b736fa175e99b2d4535c8373ffeb76ec17163201a",
+    "T8_RECIPE_FREEZE.json": "436710fe86d98dec6a27b8704fe2a8363cf1da7c3400b73dbad047bfd8ab17bd",
+    "T8_INDEPENDENT_PRETRAIN_CHECK.json": "427192a506476035437c25cdb009cd65af13712b40bb499e8a2abde413dd88cf",
+    "complete_experiments.ps1": "27e872ee33223b14efdca47cd5c14979b6cff7870ecf33579df61cfbeb1ec6a7",
+    "eager_loader.py": "2787587c8bbcb7b5aa395c2e4df998fc62dc8baf73022e8a4fb85eb7d9712524",
+    "EXECUTION_REPAIR.md": "f1d568863bb7a5694ef08c00d290af0c6d47a7c68fc7babcabe70aa0e5b6d2cf"
+  }
+}

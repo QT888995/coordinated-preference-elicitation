@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "resource_cases": 855,
+  "different_main_count_witnesses": 34,
+  "different_symmetric_witnesses": 0,
+  "unique_cases_with_either_change": 34,
+  "all_reported_fee_values_expected_activation_and_hard_capacity_equal": true,
+  "personal_support_maxima_changes": [
+    {
+      "case": "m10_r1_unit_unrestricted_b5",
+      "original": [
+        4,
+        4,
+        4,
+        3,
+        3
+      ],
+      "fresh": [
+        4,
+        4,
+        4,
+        3,
+        4
+      ],
+      "input_limits": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    }
+  ],
+  "interpretation": "Optimal witnesses need not be unique. The one changed personal support maximum remains within the same named input limits; it is not a minimum-workload claim."
+}

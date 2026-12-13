@@ -1,0 +1,807 @@
+{
+  "protocol_sha256": "25458445dd33898abfccd71f7e29eead5dfe1b99c86aa9816dcdc8d4f055b420",
+  "tasks_sha256": "44f2ad5b7c16c3113878df3d49921aa4d359ebf2472d863c269b7a96f6336341",
+  "canonical_groups": [
+    {
+      "canonical": "aesthetics:46,103,140,284",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:54,196,345,538",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:194,334,541,633",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:33,48,221,260",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:310,331,377,534",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:35,65,404,565",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:23,31,265,314",
+      "criterion_tasks": 5,
+      "split": "development"
+    },
+    {
+      "canonical": "aesthetics:72,236,423,637",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:60,410,449,516",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:71,154,190,312",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:24,100,207,441",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:160,169,510,590",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:277,431,559,581",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:313,328,329,599",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:165,231,250,478",
+      "criterion_tasks": 5,
+      "split": "development"
+    },
+    {
+      "canonical": "aesthetics:7,174,175,361",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:129,440,491,513",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:439,505,563,632",
+      "criterion_tasks": 5,
+      "split": "development"
+    },
+    {
+      "canonical": "aesthetics:141,245,603,615",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:270,426,586,597",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:64,83,146,464",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:4,68,348,642",
+      "criterion_tasks": 5,
+      "split": "development"
+    },
+    {
+      "canonical": "aesthetics:138,143,233,575",
+      "criterion_tasks": 5,
+      "split": "development"
+    },
+    {
+      "canonical": "aesthetics:254,255,400,508",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:86,321,394,536",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:131,303,450,610",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:16,112,283,300",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:13,373,475,621",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:379,479,545,639",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:58,208,386,457",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:211,376,501,523",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:101,186,562,600",
+      "criterion_tasks": 5,
+      "split": "development"
+    },
+    {
+      "canonical": "aesthetics:252,456,569,584",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:197,219,264,558",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:9,273,435,640",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:21,239,583,589",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:119,173,257,498",
+      "criterion_tasks": 5,
+      "split": "development"
+    },
+    {
+      "canonical": "aesthetics:210,492,629,631",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:153,263,326,391",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:217,293,461,465",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:44,296,473,539",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:237,324,434,442",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:69,302,482,585",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:90,420,561,622",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:111,113,202,444",
+      "criterion_tasks": 5,
+      "split": "development"
+    },
+    {
+      "canonical": "aesthetics:97,116,316,318",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:287,322,463,529",
+      "criterion_tasks": 5,
+      "split": "development"
+    },
+    {
+      "canonical": "aesthetics:176,382,395,436",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:99,133,134,340",
+      "criterion_tasks": 5,
+      "split": "development"
+    },
+    {
+      "canonical": "aesthetics:155,380,469,644",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:428,489,496,611",
+      "criterion_tasks": 5,
+      "split": "development"
+    },
+    {
+      "canonical": "aesthetics:62,402,408,506",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:188,566,593,601",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:139,195,272,596",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:167,555,564,624",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:193,240,295,594",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:104,114,216,568",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:122,187,579,580",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:446,503,526,532",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:22,94,105,488",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:271,342,398,497",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:307,483,485,641",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:73,157,224,571",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:37,89,185,620",
+      "criterion_tasks": 5,
+      "split": "development"
+    },
+    {
+      "canonical": "aesthetics:107,136,282,330",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:81,183,242,419",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:125,323,336,388",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:390,411,524,544",
+      "criterion_tasks": 5,
+      "split": "development"
+    },
+    {
+      "canonical": "aesthetics:147,347,472,474",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:40,291,429,623",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:12,262,425,560",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:6,38,288,602",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:161,226,227,230",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:30,168,511,525",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:28,213,225,267",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:20,214,238,551",
+      "criterion_tasks": 5,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "aesthetics:374,415,481,608",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:137,142,290,371",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:123,124,338,349",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "aesthetics:52,285,327,567",
+      "criterion_tasks": 5,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:109,274,278,384",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:315,346,389,635",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:67,204,325,627",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:11,246,356,537",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:150,406,549,634",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:1,177,301,337",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:57,96,354,547",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:3,117,588,619",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:126,179,305,519",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:452,453,582,613",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:95,249,467,494",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:180,355,507,522",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:357,438,470,480",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:34,235,362,574",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:102,209,332,528",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:247,421,432,512",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:130,163,280,487",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:26,70,468,517",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:229,543,546,638",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:41,127,206,466",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:80,212,515,530",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:15,198,521,626",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:299,364,454,591",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:445,490,504,577",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:42,49,387,416",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:61,268,413,459",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:172,199,311,609",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:56,241,476,499",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:132,335,360,625",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:84,118,191,433",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:39,91,359,399",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:92,228,430,552",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:5,159,556,557",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:144,151,203,363",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:166,366,383,572",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:192,297,365,486",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:17,149,256,418",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:32,182,333,493",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:53,121,437,514",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:152,289,309,458",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:87,164,500,553",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:110,135,535,540",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:76,370,393,403",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:36,85,170,471",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:8,223,244,630",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:353,358,616,617",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:45,115,200,612",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:259,417,527,614",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:189,484,598,643",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:220,234,306,367",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:412,502,533,595",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:253,308,397,407",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:93,181,424,462",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:51,248,319,385",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:108,275,451,587",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:19,350,592,618",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:63,215,286,427",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:25,156,372,607",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:66,88,339,422",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:10,106,243,604",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:218,317,392,448",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:343,443,570,578",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:14,120,344,447",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:74,79,369,477",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:47,542,554,573",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:55,162,232,258",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:2,158,171,548",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:59,178,266,550",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:43,279,378,396",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:77,222,381,405",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:78,341,352,409",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:269,294,520,605",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:82,145,201,518",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:98,375,414,509",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:29,50,205,281",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:128,184,298,576",
+      "criterion_tasks": 4,
+      "split": "development"
+    },
+    {
+      "canonical": "descriptions:261,304,495,531",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:75,148,276,351",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    },
+    {
+      "canonical": "descriptions:251,368,455,628",
+      "criterion_tasks": 4,
+      "split": "training-design"
+    },
+    {
+      "canonical": "descriptions:18,292,320,401",
+      "criterion_tasks": 4,
+      "split": "external-replay"
+    }
+  ],
+  "no_learned_parameters_or_outcome_selection": true
+}

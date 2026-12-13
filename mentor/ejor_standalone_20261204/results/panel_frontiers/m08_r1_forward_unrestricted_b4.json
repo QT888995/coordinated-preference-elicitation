@@ -1,0 +1,227 @@
+{
+  "status": "optimal",
+  "value": "442/75",
+  "probabilities": [
+    "74/1725",
+    "91/345",
+    "488/15525",
+    "856/15525",
+    "181/1725",
+    "83/1725",
+    "86/1725",
+    "988/15525",
+    "602/15525",
+    "152/1725",
+    "109/1725",
+    "26/345",
+    "8/207",
+    "1/75",
+    "118/5175"
+  ],
+  "equality_dual": [
+    "-64",
+    "28",
+    "88/3",
+    "88/3",
+    "32",
+    "-3",
+    "-10/3",
+    "-10/3",
+    "-4",
+    "-16/3",
+    "-16/3",
+    "-16/3",
+    "-16/3",
+    "-16/3",
+    "-16/3"
+  ],
+  "inequality_dual": [],
+  "all_column_dual_slacks_nonnegative": true,
+  "exact_primal_dual_equality": true,
+  "dual_reconstruction_repaired": false,
+  "p": 5,
+  "m": 8,
+  "r": 1,
+  "action_count": 5,
+  "enumerated_states": 495,
+  "allowed_states": 460,
+  "fees": [
+    "1/2",
+    "1",
+    "1",
+    "2",
+    "4"
+  ],
+  "limits": [
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "capacity_budget": 4,
+  "reserve": null,
+  "premium": "0",
+  "alpha": null,
+  "counts": [
+    [
+      0,
+      0,
+      2,
+      3,
+      3
+    ],
+    [
+      0,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      0,
+      3,
+      0,
+      3
+    ],
+    [
+      2,
+      0,
+      3,
+      3,
+      0
+    ],
+    [
+      2,
+      2,
+      0,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      2,
+      0,
+      2
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      0
+    ],
+    [
+      2,
+      3,
+      0,
+      0,
+      3
+    ],
+    [
+      2,
+      3,
+      0,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      3,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      3,
+      2
+    ],
+    [
+      3,
+      0,
+      2,
+      0,
+      3
+    ],
+    [
+      3,
+      0,
+      3,
+      2,
+      0
+    ],
+    [
+      3,
+      2,
+      0,
+      3,
+      0
+    ],
+    [
+      3,
+      3,
+      0,
+      2,
+      0
+    ]
+  ],
+  "expected_fee": "442/75",
+  "expected_active": "52/15",
+  "active_distribution": {
+    "3": "8/15",
+    "4": "7/15"
+  },
+  "hard_capacity": 4,
+  "personal_maximum": [
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "certified_overlap_and_query_margins": true,
+  "case": "m08_r1_forward_unrestricted_b4",
+  "fee_id": "forward",
+  "limit_id": "unrestricted",
+  "independent_expected_fee": "5526513/781250",
+  "independent_expected_active": "325089/78125",
+  "independent_hard_capacity": 5,
+  "independent_feasible": false,
+  "reviewer_symmetric_baseline": {
+    "status": "optimal",
+    "value": "442/75",
+    "probabilities": [
+      "8/15",
+      "7/15"
+    ],
+    "equality_dual": [
+      "136/15",
+      "-17/60"
+    ],
+    "inequality_dual": [],
+    "all_column_dual_slacks_nonnegative": true,
+    "exact_primal_dual_equality": true,
+    "dual_reconstruction_repaired": false,
+    "occupancies": [
+      [
+        0,
+        0,
+        2,
+        3,
+        3
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        2
+      ]
+    ]
+  }
+}

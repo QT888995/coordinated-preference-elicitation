@@ -1,0 +1,195 @@
+{
+  "status": "optimal",
+  "value": "67/16",
+  "probabilities": [
+    "39/1360",
+    "3/68",
+    "3/340",
+    "27/170",
+    "107/4080",
+    "3/68",
+    "53/340",
+    "7/272",
+    "8/85",
+    "11/170",
+    "19/340",
+    "21/340",
+    "9/85",
+    "21/170",
+    "7/4080"
+  ],
+  "equality_dual": [
+    "-93/4",
+    "45/4",
+    "45/4",
+    "45/4",
+    "45/4",
+    "-5/4",
+    "-5/4",
+    "-5/4",
+    "-5/4",
+    "-5/4",
+    "-5/4",
+    "-5/4",
+    "-5/4",
+    "-5/4",
+    "-5/4"
+  ],
+  "inequality_dual": [
+    "-5"
+  ],
+  "all_column_dual_slacks_nonnegative": true,
+  "exact_primal_dual_equality": true,
+  "dual_reconstruction_repaired": false,
+  "p": 5,
+  "m": 10,
+  "r": 1,
+  "action_count": 5,
+  "enumerated_states": 1001,
+  "allowed_states": 1001,
+  "fees": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "limits": [
+    10,
+    10,
+    10,
+    10,
+    10
+  ],
+  "capacity_budget": 5,
+  "reserve": 2,
+  "premium": "1/4",
+  "alpha": "1",
+  "counts": [
+    [
+      0,
+      0,
+      3,
+      3,
+      4
+    ],
+    [
+      0,
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      0,
+      3,
+      3,
+      0,
+      4
+    ],
+    [
+      0,
+      3,
+      3,
+      2,
+      2
+    ],
+    [
+      0,
+      4,
+      3,
+      3,
+      0
+    ],
+    [
+      2,
+      0,
+      3,
+      2,
+      3
+    ],
+    [
+      2,
+      2,
+      0,
+      3,
+      3
+    ],
+    [
+      3,
+      0,
+      0,
+      3,
+      4
+    ],
+    [
+      3,
+      0,
+      3,
+      4,
+      0
+    ],
+    [
+      3,
+      0,
+      4,
+      0,
+      3
+    ],
+    [
+      3,
+      2,
+      2,
+      0,
+      3
+    ],
+    [
+      3,
+      3,
+      0,
+      2,
+      2
+    ],
+    [
+      3,
+      3,
+      2,
+      0,
+      2
+    ],
+    [
+      3,
+      3,
+      2,
+      2,
+      0
+    ],
+    [
+      3,
+      4,
+      0,
+      3,
+      0
+    ]
+  ],
+  "expected_fee": "15/4",
+  "expected_active": "15/4",
+  "active_distribution": {
+    "3": "1/4",
+    "4": "3/4"
+  },
+  "hard_capacity": 4,
+  "personal_maximum": [
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "certified_overlap_and_query_margins": true,
+  "case": "m10_r1_unit_unrestricted_b2_a1_l1-4",
+  "fee_id": "unit",
+  "limit_id": "unrestricted",
+  "expected_overflow": "7/4",
+  "overflow_probability": "1"
+}

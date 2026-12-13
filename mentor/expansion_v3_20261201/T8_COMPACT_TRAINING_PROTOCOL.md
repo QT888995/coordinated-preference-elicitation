@@ -1,0 +1,9 @@
+# Two supplementary compact-sampler fits
+
+Register before any T7 evaluation comparisons. The completed maximum41-column,128-state binary-linear structure is selected by its data-independent maximum-compatible-pool criterion, with both fixed structural starts retained. It is not chosen using prediction outcomes. Old37-column and256-state ablations remain reported; their numerical structure outcomes may be known.
+
+Train ordinal_median_compact3 for seeds20261201/20261202. Use exactly T7's1024 complete training inputs,256 development comparisons,32-question order, base model/LoRA/optimizer/scheduler/clipping/checkpoint/common median development target and calibration. Per batch uniformly draw one integer in0..127 using SeedSequence([seed,batch_index,20261213]), omit the indicated one of four people, and use the queried three-person ordinal median. Keep3072 training opinions and1024 shared development opinions. Save every selected person, scalar target and realized/support resource count; independently audit before fitting.
+
+The two supplementary adapters and calibrations must be frozen before the parent opens T7 evaluation outcomes. T7's eight fits and primary three-comparison family are unchanged. Evaluate on identical505/176 fixed new panels, reuse original T7 frozen base and graph3-control predictions with source hashes. Retain raw/calibrated states, both seeds and every outcome.
+
+One supplementary comparison per panel: compact3 versus T7 graph3, baseline loss minus candidate loss. Report soft consensus CE and squared consensus error.10000 paired-prompt bootstrap draws, seeds20261213(MultiPref) and20261214(HelpSteer), percentile2.5%/97.5%; descriptive intervals, not added to T7's simultaneous family. No noninferiority, equivalence or model-quality improvement is presumed. No further methods, starts or training runs will be added to this stage merely to obtain a positive effect.

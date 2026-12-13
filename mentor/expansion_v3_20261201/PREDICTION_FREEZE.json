@@ -1,0 +1,42 @@
+{
+  "frozen_utc": "2026-12-01T02:45:26.568257+00:00",
+  "model_freeze_sha256": "8686a263bdd7bd01451e8a4f1c9f918b668c82a92cd42e24719366e037265c63",
+  "files": {
+    "base": {
+      "archive_sha256": "6dc6a23569899135a4fb038ffe90b49bdc834f078dae81d7051f916d317e9fe5",
+      "receipt_sha256": "85ca4e4f5224839c86b1cd3a79f884780af72205ab53162da17acde3fec6ec5d"
+    },
+    "ordinal_mean_full4_seed20261201": {
+      "archive_sha256": "25d2f6cf0930436bb82acb35c994eefd21381cc6fae82a2c1122999be96a5e87",
+      "receipt_sha256": "4416dcabf3bf9ddb3e290af177d4828168473c19e08e68576f4bcbd88fe053f1"
+    },
+    "ordinal_mean_full4_seed20261202": {
+      "archive_sha256": "071870c5d3efc541e0f48575102dffaa3212f38710ad2a79d791348a945b9b8b",
+      "receipt_sha256": "31209da9e073e7451cc4b99991003dcbaa7e51d068fdc3b78aba29946b422178"
+    },
+    "ordinal_median_full4_seed20261201": {
+      "archive_sha256": "80e2cccb402a2027f5785910337a77dad2cb89096c33cdbe8af616bcf866c291",
+      "receipt_sha256": "5731699546f045213510ac3dceb5d75b115bce51d170dc6cc8854382fb6365af"
+    },
+    "ordinal_median_full4_seed20261202": {
+      "archive_sha256": "16f0d854b1d39f9ae052aaa3bd7de44193f2fa3986910506e94e24d336daea5b",
+      "receipt_sha256": "9ac6e970cf345d519ecdbc99a3ecae09410599254ff6c21019ec4cbaed76f9a3"
+    },
+    "ordinal_median_ind3_seed20261201": {
+      "archive_sha256": "c9f6562ddfaee739cb322db7bb47425134f352d12b42f4a9897dc26303d38a9f",
+      "receipt_sha256": "8e94739b6f85dba3de45093f2a8c367ff629a209bdcbf444cc0acc540047566c"
+    },
+    "ordinal_median_ind3_seed20261202": {
+      "archive_sha256": "ec2242c093baea786af8e2e00258353410145e0bd6a3b4c84ea466e39828d2d0",
+      "receipt_sha256": "86c91efba59d1874dd3ff50fbe61384f079396f37b3029cff673da8a48a0d7b0"
+    },
+    "ordinal_median_graph3_seed20261201": {
+      "archive_sha256": "73054a1278e24e6addb59391bf592e7196f61fd6b434d050820e417412c1fa74",
+      "receipt_sha256": "5907e817fd06cd0365e165e17b068a2857ba1ea95023431ac104bfc0437bdda3"
+    },
+    "ordinal_median_graph3_seed20261202": {
+      "archive_sha256": "a1074625d6ea0ef2c2d78463328e5dcc2cb2f1742a27c1c80fcb953419b1623f",
+      "receipt_sha256": "c43213a2187322ddd6db9dc070d6b1e3b46fa88be234b9a5547c402581a05918"
+    }
+  }
+}

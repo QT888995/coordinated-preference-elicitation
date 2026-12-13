@@ -1,0 +1,50 @@
+{
+  "status": "infeasible",
+  "farkas": [
+    "1735/726",
+    "0",
+    "0",
+    "-95/66",
+    "-875/1452",
+    "-75/484",
+    "1055/4356",
+    "235/242",
+    "25/66",
+    "-235/726",
+    "-5/726",
+    "-245/1452",
+    "-1055/2178",
+    "-10/1089",
+    "-365/1452",
+    "775/121"
+  ],
+  "negative_rhs": "-1",
+  "all_column_slacks_nonnegative": true,
+  "p": 5,
+  "m": 10,
+  "r": 1,
+  "action_count": 5,
+  "enumerated_states": 1001,
+  "allowed_states": 596,
+  "fees": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "limits": [
+    3,
+    3,
+    10,
+    10,
+    10
+  ],
+  "capacity_budget": 5,
+  "reserve": 3,
+  "premium": "2",
+  "alpha": "0",
+  "case": "m10_r1_unit_identity_b3_a0_l2",
+  "fee_id": "unit",
+  "limit_id": "identity"
+}
