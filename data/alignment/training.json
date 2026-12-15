@@ -1,0 +1,25 @@
+{
+  "training_cases": 1024,
+  "development_cases": 256,
+  "evaluation_prompts": {
+    "multipref": 505,
+    "helpsteer": 176
+  },
+  "batch_size": 32,
+  "seed_ids": [
+    1,
+    2
+  ],
+  "update_steps": 32,
+  "checkpoints": [
+    0,
+    8,
+    16,
+    24,
+    32
+  ],
+  "assignment_protocol_sha256": {
+    "compact": "86d58dd020f29fda5a21342b736fa175e99b2d4535c8373ffeb76ec17163201a",
+    "standard": "474f71bc80ffb9be4cd3f7e7b4b8758ba5b7e922845caeb551256e1cafd6914d"
+  }
+}

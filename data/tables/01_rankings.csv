@@ -1,0 +1,28 @@
+Criterion / split,Tasks,Rank types,Pairwise disagreement,Top-vote share,Best-score margin,Score dispersion
+A Color harmony / Train,39,170/39,523/1170,20/39,29/195,3448/8775
+A Color harmony / Dev,13,58/13,88/195,34/65,34/195,1124/2925
+A Color harmony / External,27,40/9,41/90,68/135,10/81,2396/6075
+A Mood and color tone / Train,39,166/39,467/1170,38/65,20/117,3004/8775
+A Mood and color tone / Dev,13,60/13,187/390,7/13,7/39,136/325
+A Mood and color tone / External,27,40/9,119/270,26/45,79/405,772/2025
+A Preference / Train,39,170/39,473/1170,37/65,2/13,2992/8775
+A Preference / Dev,13,53/13,35/78,38/65,32/195,382/975
+A Preference / External,27,121/27,176/405,16/27,1/5,2272/6075
+A Typography / Train,39,56/13,499/1170,22/39,20/117,3214/8775
+A Typography / Dev,13,57/13,6/13,33/65,37/195,1192/2925
+A Typography / External,27,121/27,41/90,26/45,23/135,476/1215
+A Visual hierarchy / Train,39,56/13,491/1170,109/195,8/45,3166/8775
+A Visual hierarchy / Dev,13,56/13,173/390,38/65,1/5,124/325
+A Visual hierarchy / External,27,119/27,61/135,14/27,53/405,484/1215
+D Color accuracy / Train,28,113/28,57/140,11/20,16/105,559/1575
+D Color accuracy / Dev,19,77/19,259/570,51/95,44/285,112/285
+D Color accuracy / External,33,13/3,71/165,32/55,91/495,548/1485
+D Preference / Train,28,123/28,71/168,19/35,17/105,568/1575
+D Preference / Dev,19,82/19,42/95,51/95,46/285,88/225
+D Preference / External,33,139/33,397/990,34/55,109/495,512/1485
+D Spatial accuracy / Train,28,17/4,179/420,11/20,67/420,194/525
+D Spatial accuracy / Dev,19,81/19,229/570,3/5,62/285,1436/4275
+D Spatial accuracy / External,33,47/11,79/198,20/33,98/495,278/825
+D Typography / Train,28,30/7,17/40,11/20,1/5,572/1575
+D Typography / Dev,19,78/19,223/570,11/19,52/285,1414/4275
+D Typography / External,33,136/33,39/110,7/11,103/495,2168/7425

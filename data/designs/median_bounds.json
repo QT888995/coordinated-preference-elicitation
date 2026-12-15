@@ -1,0 +1,170 @@
+{
+  "passed": true,
+  "p_selected": "3/4",
+  "scope": "Every pairwise independent uniform omission law on these fixed four-reviewer panels.",
+  "capacity_sum_lower": 2100,
+  "global_peak_lower": 79,
+  "batches": [
+    {
+      "batch_id": "b000",
+      "mean_lower_exact": "204847/4800",
+      "capacity_lower": 43
+    },
+    {
+      "batch_id": "b001",
+      "mean_lower_exact": "11373/200",
+      "capacity_lower": 57
+    },
+    {
+      "batch_id": "b002",
+      "mean_lower_exact": "134167/2800",
+      "capacity_lower": 48
+    },
+    {
+      "batch_id": "b003",
+      "mean_lower_exact": "11523/200",
+      "capacity_lower": 58
+    },
+    {
+      "batch_id": "b004",
+      "mean_lower_exact": "39227/800",
+      "capacity_lower": 50
+    },
+    {
+      "batch_id": "b005",
+      "mean_lower_exact": "6099/100",
+      "capacity_lower": 61
+    },
+    {
+      "batch_id": "b006",
+      "mean_lower_exact": "237127/4800",
+      "capacity_lower": 50
+    },
+    {
+      "batch_id": "b007",
+      "mean_lower_exact": "23871/400",
+      "capacity_lower": 60
+    },
+    {
+      "batch_id": "b008",
+      "mean_lower_exact": "18631/400",
+      "capacity_lower": 47
+    },
+    {
+      "batch_id": "b009",
+      "mean_lower_exact": "23871/400",
+      "capacity_lower": 60
+    },
+    {
+      "batch_id": "b010",
+      "mean_lower_exact": "98401/2400",
+      "capacity_lower": 42
+    },
+    {
+      "batch_id": "b011",
+      "mean_lower_exact": "303/4",
+      "capacity_lower": 76
+    },
+    {
+      "batch_id": "b012",
+      "mean_lower_exact": "1149/16",
+      "capacity_lower": 72
+    },
+    {
+      "batch_id": "b013",
+      "mean_lower_exact": "72",
+      "capacity_lower": 72
+    },
+    {
+      "batch_id": "b014",
+      "mean_lower_exact": "573/8",
+      "capacity_lower": 72
+    },
+    {
+      "batch_id": "b015",
+      "mean_lower_exact": "1161/16",
+      "capacity_lower": 73
+    },
+    {
+      "batch_id": "b016",
+      "mean_lower_exact": "141/2",
+      "capacity_lower": 71
+    },
+    {
+      "batch_id": "b017",
+      "mean_lower_exact": "1131/16",
+      "capacity_lower": 71
+    },
+    {
+      "batch_id": "b018",
+      "mean_lower_exact": "1215/16",
+      "capacity_lower": 76
+    },
+    {
+      "batch_id": "b019",
+      "mean_lower_exact": "579/8",
+      "capacity_lower": 73
+    },
+    {
+      "batch_id": "b020",
+      "mean_lower_exact": "1161/16",
+      "capacity_lower": 73
+    },
+    {
+      "batch_id": "b021",
+      "mean_lower_exact": "315/4",
+      "capacity_lower": 79
+    },
+    {
+      "batch_id": "b022",
+      "mean_lower_exact": "279/4",
+      "capacity_lower": 70
+    },
+    {
+      "batch_id": "b023",
+      "mean_lower_exact": "1263/16",
+      "capacity_lower": 79
+    },
+    {
+      "batch_id": "b024",
+      "mean_lower_exact": "561/8",
+      "capacity_lower": 71
+    },
+    {
+      "batch_id": "b025",
+      "mean_lower_exact": "543/8",
+      "capacity_lower": 68
+    },
+    {
+      "batch_id": "b026",
+      "mean_lower_exact": "555/8",
+      "capacity_lower": 70
+    },
+    {
+      "batch_id": "b027",
+      "mean_lower_exact": "585/8",
+      "capacity_lower": 74
+    },
+    {
+      "batch_id": "b028",
+      "mean_lower_exact": "1149/16",
+      "capacity_lower": 72
+    },
+    {
+      "batch_id": "b029",
+      "mean_lower_exact": "573/8",
+      "capacity_lower": 72
+    },
+    {
+      "batch_id": "b030",
+      "mean_lower_exact": "1107/16",
+      "capacity_lower": 70
+    },
+    {
+      "batch_id": "b031",
+      "mean_lower_exact": "555/8",
+      "capacity_lower": 70
+    }
+  ],
+  "checker_sha256": "332624009ca688c60d257b97aed0d6c111639ad69a98dad7ce6dfb5b2958b26a"
+}

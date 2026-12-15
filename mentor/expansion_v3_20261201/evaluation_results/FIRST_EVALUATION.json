@@ -1,6 +1,0 @@
-{
-  "first_comparison_utc": "2026-12-01T02:45:26.570451+00:00",
-  "model_freeze_sha256": "8686a263bdd7bd01451e8a4f1c9f918b668c82a92cd42e24719366e037265c63",
-  "prediction_freeze_sha256": "d68282fa56237f54864988f0a45bd36b7dd29ad512d651427da86bb8725a6ad6",
-  "evaluator_sha256": "983f17e1148c4b9ce9a8f7d7c389c6832affb12c30b597be5a4605029c5f3c33"
-}

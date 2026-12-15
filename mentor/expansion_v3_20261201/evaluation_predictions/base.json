@@ -1,9 +1,0 @@
-{
-  "name": "base",
-  "model_freeze_sha256": "8686a263bdd7bd01451e8a4f1c9f918b668c82a92cd42e24719366e037265c63",
-  "predictions_sha256": "6dc6a23569899135a4fb038ffe90b49bdc834f078dae81d7051f916d317e9fe5",
-  "pairs": 681,
-  "labels_opened": false,
-  "elapsed_seconds": 54.02905129996361,
-  "peak_cuda_mb": 1202.0
-}

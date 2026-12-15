@@ -1,5 +1,0 @@
-{
-  "changes": "Input root and local verifier import only; mathematical checker and extracted verify function unchanged",
-  "verifier_original_sha256": "e935c47c3ba17ae2085bf7561026aee3c6fa9b095abbac93ed4ddacbb152dc29",
-  "requires_other_paper": false
-}

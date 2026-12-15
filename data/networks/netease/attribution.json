@@ -1,0 +1,21 @@
+{
+  "title": "A Dataset for the Validation of Truth Inference Algorithms Suitable for Online Deployment",
+  "authors": [
+    "Fei Wang",
+    "Haoyu Liu",
+    "Haoyang Bi",
+    "Xiangzhuang Shen",
+    "Renyu Zhu",
+    "Runze Wu",
+    "Minmin Lin",
+    "Tangjie Lv",
+    "Changjie Fan",
+    "Qi Liu",
+    "Zhenya Huang",
+    "Enhong Chen"
+  ],
+  "source": "https://github.com/fuxiAIlab/NetEaseCrowd-Dataset",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "changes": "Two recorded respondents per task selected by identifier hash. Includes transformed graphs and their allocation results under the same license."
+}

@@ -1,0 +1,27 @@
+{
+  "TASTE": {
+    "source": "https://huggingface.co/datasets/purvanshi/TASTE",
+    "scope": "Ranking bundles and matched metadata. Original MIT notice in panels/taste/LICENSE. No images."
+  },
+  "MultiPref": {
+    "source": "https://huggingface.co/datasets/allenai/multipref",
+    "scope": "Panel assignments, model scores and training statistics. Raw prompts and model weights are external."
+  },
+  "Community Alignment": {
+    "source": "https://huggingface.co/datasets/facebook/community-alignment-dataset",
+    "scope": "Derived allocation statistics."
+  },
+  "HelpSteer2-Preference": {
+    "source": "https://huggingface.co/datasets/nvidia/HelpSteer2/tree/main/preference",
+    "scope": "Held-out preference scores and paired losses."
+  },
+  "NetEaseCrowd": {
+    "source": "https://huggingface.co/datasets/liuhyuu/NetEaseCrowd",
+    "scope": "Two-responder task graphs. See networks/netease for attribution and license."
+  },
+  "email-Enron": {
+    "source": "https://snap.stanford.edu/data/email-Enron.html",
+    "credit": "Stanford Network Analysis Project, Jure Leskovec and Andrej Krevl",
+    "scope": "Undirected topology proxy. Fitted extensions are synthetic."
+  }
+}

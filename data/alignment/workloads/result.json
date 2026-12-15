@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "laws": 640,
+  "complete_paths": 122880,
+  "individual_first_and_second_workload_moments_exact": true,
+  "degree_moment_bound": "ceil((3d+1)/4)",
+  "summary": [
+    {
+      "family": "gf4_xor",
+      "seed": 1,
+      "support_peak": 83,
+      "global_maximum_individual_workload": 31,
+      "sum_batch_maximum_individual_workloads": 416,
+      "sum_batch_necessary_maximum_workloads": 356,
+      "sum_batch_independent_maximum_workloads": 437
+    },
+    {
+      "family": "gf4_xor",
+      "seed": 2,
+      "support_peak": 83,
+      "global_maximum_individual_workload": 32,
+      "sum_batch_maximum_individual_workloads": 417,
+      "sum_batch_necessary_maximum_workloads": 356,
+      "sum_batch_independent_maximum_workloads": 437
+    },
+    {
+      "family": "gf4",
+      "seed": 1,
+      "support_peak": 83,
+      "global_maximum_individual_workload": 32,
+      "sum_batch_maximum_individual_workloads": 417,
+      "sum_batch_necessary_maximum_workloads": 356,
+      "sum_batch_independent_maximum_workloads": 437
+    },
+    {
+      "family": "gf4",
+      "seed": 2,
+      "support_peak": 83,
+      "global_maximum_individual_workload": 31,
+      "sum_batch_maximum_individual_workloads": 417,
+      "sum_batch_necessary_maximum_workloads": 356,
+      "sum_batch_independent_maximum_workloads": 437
+    },
+    {
+      "family": "binary",
+      "seed": 1,
+      "support_peak": 83,
+      "global_maximum_individual_workload": 31,
+      "sum_batch_maximum_individual_workloads": 413,
+      "sum_batch_necessary_maximum_workloads": 356,
+      "sum_batch_independent_maximum_workloads": 437
+    },
+    {
+      "family": "binary",
+      "seed": 2,
+      "support_peak": 83,
+      "global_maximum_individual_workload": 31,
+      "sum_batch_maximum_individual_workloads": 412,
+      "sum_batch_necessary_maximum_workloads": 356,
+      "sum_batch_independent_maximum_workloads": 437
+    },
+    {
+      "family": "binary41",
+      "seed": 1,
+      "support_peak": 83,
+      "global_maximum_individual_workload": 32,
+      "sum_batch_maximum_individual_workloads": 413,
+      "sum_batch_necessary_maximum_workloads": 356,
+      "sum_batch_independent_maximum_workloads": 437
+    },
+    {
+      "family": "binary41",
+      "seed": 2,
+      "support_peak": 83,
+      "global_maximum_individual_workload": 31,
+      "sum_batch_maximum_individual_workloads": 413,
+      "sum_batch_necessary_maximum_workloads": 356,
+      "sum_batch_independent_maximum_workloads": 437
+    }
+  ],
+  "source_opinions_read": false,
+  "new_optimization_or_training": false,
+  "code_sha256": "72e2e525c9be6b44c328248cb0bc89dfa84bb1b2eb7793a484e4dec1dfb54a63",
+  "laws_sha256": "e0d62146457b47fc98b155541440ddb7f0682efa28dc5c9f47435788a08381c3",
+  "source_files_sha256": {
+    "median_routing_cases.jsonl": "8501a97aa3a5175c7cbf4a1bf27622d29bd1fdf8f0bea48e2238e1bc0ef5531e",
+    "compact_structure\\cases.jsonl": "af29ba1d99d6bae0002707509fb2728b4b29d86db22edca284bddebb912a2399",
+    "maximum41\\cases.jsonl": "41fa0f952f6efdc126f61fddca2e6a89416b6fe10f61edd7233ded4b8ee091da"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "resource_cells": 855,
+  "optimal": 264,
+  "infeasible": 591,
+  "same_B_limits_contract_comparisons": 174,
+  "strict_improvement_cells": 14,
+  "tied_cells": 160,
+  "improvement_groups": [
+    {
+      "m": 10,
+      "r": 1,
+      "fee": "forward",
+      "limits": "identity",
+      "B": [
+        4,
+        5
+      ],
+      "lp_fee": "19/3",
+      "symmetric_fee": "34/5",
+      "relative_gain_percent": 6.862745098039215
+    },
+    {
+      "m": 10,
+      "r": 1,
+      "fee": "forward",
+      "limits": "unrestricted",
+      "B": [
+        4,
+        5
+      ],
+      "lp_fee": "377/60",
+      "symmetric_fee": "51/8",
+      "relative_gain_percent": 1.4379084967320261
+    },
+    {
+      "m": 10,
+      "r": 1,
+      "fee": "reverse",
+      "limits": "identity",
+      "B": [
+        4,
+        5
+      ],
+      "lp_fee": "377/60",
+      "symmetric_fee": "34/5",
+      "relative_gain_percent": 7.598039215686274
+    },
+    {
+      "m": 10,
+      "r": 1,
+      "fee": "reverse",
+      "limits": "unrestricted",
+      "B": [
+        4,
+        5
+      ],
+      "lp_fee": "377/60",
+      "symmetric_fee": "51/8",
+      "relative_gain_percent": 1.4379084967320261
+    },
+    {
+      "m": 10,
+      "r": 1,
+      "fee": "unit",
+      "limits": "identity",
+      "B": [
+        4,
+        5
+      ],
+      "lp_fee": "15/4",
+      "symmetric_fee": "4",
+      "relative_gain_percent": 6.25
+    },
+    {
+      "m": 32,
+      "r": 1,
+      "fee": "forward",
+      "limits": "identity",
+      "B": [
+        5
+      ],
+      "lp_fee": "172515356/22539825",
+      "symmetric_fee": "4794/625",
+      "relative_gain_percent": 0.2163912423566353
+    },
+    {
+      "m": 32,
+      "r": 1,
+      "fee": "forward",
+      "limits": "unrestricted",
+      "B": [
+        5
+      ],
+      "lp_fee": "72143/9450",
+      "symmetric_fee": "4794/625",
+      "relative_gain_percent": 0.4722062189730108
+    },
+    {
+      "m": 32,
+      "r": 1,
+      "fee": "reverse",
+      "limits": "identity",
+      "B": [
+        5
+      ],
+      "lp_fee": "72143/9450",
+      "symmetric_fee": "4794/625",
+      "relative_gain_percent": 0.4722062189730108
+    },
+    {
+      "m": 32,
+      "r": 1,
+      "fee": "reverse",
+      "limits": "unrestricted",
+      "B": [
+        5
+      ],
+      "lp_fee": "72143/9450",
+      "symmetric_fee": "4794/625",
+      "relative_gain_percent": 0.4722062189730108
+    }
+  ]
+}

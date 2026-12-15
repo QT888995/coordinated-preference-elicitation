@@ -1,9 +1,0 @@
-{
-  "name": "ordinal_median_full4_seed20261201",
-  "model_freeze_sha256": "8686a263bdd7bd01451e8a4f1c9f918b668c82a92cd42e24719366e037265c63",
-  "predictions_sha256": "80e2cccb402a2027f5785910337a77dad2cb89096c33cdbe8af616bcf866c291",
-  "pairs": 681,
-  "labels_opened": false,
-  "elapsed_seconds": 54.866487200022675,
-  "peak_cuda_mb": 1202.0
-}

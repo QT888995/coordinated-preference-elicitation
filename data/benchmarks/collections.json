@@ -1,0 +1,1402 @@
+[
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 3,
+    "independent": 202,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 4,
+    "independent": 212,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 5,
+    "independent": 207,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 6,
+    "independent": 211,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 7,
+    "independent": 212,
+    "coordinated": 184
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 8,
+    "independent": 214,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 9,
+    "independent": 211,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 10,
+    "independent": 200,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 11,
+    "independent": 203,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 12,
+    "independent": 210,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 13,
+    "independent": 201,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 14,
+    "independent": 205,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 15,
+    "independent": 213,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 16,
+    "independent": 212,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 17,
+    "independent": 211,
+    "coordinated": 184
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 18,
+    "independent": 205,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 19,
+    "independent": 206,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 20,
+    "independent": 200,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 21,
+    "independent": 215,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 1,
+    "seed": 22,
+    "independent": 207,
+    "coordinated": 185
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 3,
+    "independent": 285,
+    "coordinated": 247
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 4,
+    "independent": 286,
+    "coordinated": 248
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 5,
+    "independent": 283,
+    "coordinated": 248
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 6,
+    "independent": 286,
+    "coordinated": 246
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 7,
+    "independent": 286,
+    "coordinated": 248
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 8,
+    "independent": 289,
+    "coordinated": 247
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 9,
+    "independent": 294,
+    "coordinated": 248
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 10,
+    "independent": 281,
+    "coordinated": 248
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 11,
+    "independent": 288,
+    "coordinated": 248
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 12,
+    "independent": 285,
+    "coordinated": 246
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 13,
+    "independent": 292,
+    "coordinated": 248
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 14,
+    "independent": 282,
+    "coordinated": 248
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 15,
+    "independent": 278,
+    "coordinated": 247
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 16,
+    "independent": 288,
+    "coordinated": 247
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 17,
+    "independent": 277,
+    "coordinated": 248
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 18,
+    "independent": 272,
+    "coordinated": 247
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 19,
+    "independent": 290,
+    "coordinated": 247
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 20,
+    "independent": 287,
+    "coordinated": 247
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 21,
+    "independent": 285,
+    "coordinated": 246
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 2,
+    "seed": 22,
+    "independent": 278,
+    "coordinated": 247
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 3,
+    "independent": 304,
+    "coordinated": 282
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 4,
+    "independent": 305,
+    "coordinated": 280
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 5,
+    "independent": 306,
+    "coordinated": 282
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 6,
+    "independent": 305,
+    "coordinated": 282
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 7,
+    "independent": 307,
+    "coordinated": 286
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 8,
+    "independent": 309,
+    "coordinated": 281
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 9,
+    "independent": 307,
+    "coordinated": 274
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 10,
+    "independent": 303,
+    "coordinated": 283
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 11,
+    "independent": 308,
+    "coordinated": 274
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 12,
+    "independent": 309,
+    "coordinated": 277
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 13,
+    "independent": 306,
+    "coordinated": 276
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 14,
+    "independent": 307,
+    "coordinated": 276
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 15,
+    "independent": 304,
+    "coordinated": 284
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 16,
+    "independent": 306,
+    "coordinated": 278
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 17,
+    "independent": 305,
+    "coordinated": 281
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 18,
+    "independent": 306,
+    "coordinated": 285
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 19,
+    "independent": 307,
+    "coordinated": 278
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 20,
+    "independent": 308,
+    "coordinated": 274
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 21,
+    "independent": 308,
+    "coordinated": 282
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 3,
+    "seed": 22,
+    "independent": 306,
+    "coordinated": 278
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 3,
+    "independent": 310,
+    "coordinated": 291
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 4,
+    "independent": 310,
+    "coordinated": 302
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 5,
+    "independent": 310,
+    "coordinated": 300
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 6,
+    "independent": 310,
+    "coordinated": 297
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 7,
+    "independent": 309,
+    "coordinated": 295
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 8,
+    "independent": 310,
+    "coordinated": 300
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 9,
+    "independent": 310,
+    "coordinated": 298
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 10,
+    "independent": 309,
+    "coordinated": 293
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 11,
+    "independent": 309,
+    "coordinated": 300
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 12,
+    "independent": 310,
+    "coordinated": 294
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 13,
+    "independent": 310,
+    "coordinated": 296
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 14,
+    "independent": 310,
+    "coordinated": 304
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 15,
+    "independent": 310,
+    "coordinated": 298
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 16,
+    "independent": 310,
+    "coordinated": 299
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 17,
+    "independent": 310,
+    "coordinated": 299
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 18,
+    "independent": 310,
+    "coordinated": 302
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 19,
+    "independent": 310,
+    "coordinated": 294
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 20,
+    "independent": 309,
+    "coordinated": 299
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 21,
+    "independent": 310,
+    "coordinated": 300
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 4,
+    "seed": 22,
+    "independent": 310,
+    "coordinated": 300
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 3,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 4,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 5,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 6,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 7,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 8,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 9,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 10,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 11,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 12,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 13,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 14,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 15,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 16,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 17,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 18,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 19,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 20,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 21,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "session_contact_events",
+    "r": 5,
+    "seed": 22,
+    "independent": 310,
+    "coordinated": 310
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 3,
+    "independent": 5,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 4,
+    "independent": 4,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 5,
+    "independent": 3,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 6,
+    "independent": 4,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 7,
+    "independent": 4,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 8,
+    "independent": 4,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 9,
+    "independent": 4,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 10,
+    "independent": 4,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 11,
+    "independent": 5,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 12,
+    "independent": 4,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 13,
+    "independent": 4,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 14,
+    "independent": 4,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 15,
+    "independent": 3,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 16,
+    "independent": 4,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 17,
+    "independent": 4,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 18,
+    "independent": 4,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 19,
+    "independent": 3,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 20,
+    "independent": 4,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 21,
+    "independent": 3,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 1,
+    "seed": 22,
+    "independent": 4,
+    "coordinated": 2
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 3,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 4,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 5,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 6,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 7,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 8,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 9,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 10,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 11,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 12,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 13,
+    "independent": 4,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 14,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 15,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 16,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 17,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 18,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 19,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 20,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 21,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 2,
+    "seed": 22,
+    "independent": 5,
+    "coordinated": 3
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 3,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 4,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 5,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 6,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 7,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 8,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 9,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 10,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 11,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 12,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 13,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 14,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 15,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 16,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 17,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 18,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 19,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 20,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 21,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 3,
+    "seed": 22,
+    "independent": 5,
+    "coordinated": 4
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 3,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 4,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 5,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 6,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 7,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 8,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 9,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 10,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 11,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 12,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 13,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 14,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 15,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 16,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 17,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 18,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 19,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 20,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 21,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 4,
+    "seed": 22,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 3,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 4,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 5,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 6,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 7,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 8,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 9,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 10,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 11,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 12,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 13,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 14,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 15,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 16,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 17,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 18,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 19,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 20,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 21,
+    "independent": 5,
+    "coordinated": 5
+  },
+  {
+    "metric": "maximum_personal_session_load",
+    "r": 5,
+    "seed": 22,
+    "independent": 5,
+    "coordinated": 5
+  }
+]

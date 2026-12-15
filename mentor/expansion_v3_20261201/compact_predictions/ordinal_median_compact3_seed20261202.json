@@ -1,9 +1,0 @@
-{
-  "name": "ordinal_median_compact3_seed20261202",
-  "model_freeze_sha256": "8bf639dad6de7834473f9a0f5e6972cbd4589f75479ae3ed44092c208f9af63d",
-  "predictions_sha256": "9e41db8472f447588a5375f5cb9c66821d2e4e6ad0082e063f9ef72c4b5d8c6e",
-  "pairs": 681,
-  "labels_opened": false,
-  "elapsed_seconds": 57.48019979998935,
-  "peak_cuda_mb": 1202.0
-}
